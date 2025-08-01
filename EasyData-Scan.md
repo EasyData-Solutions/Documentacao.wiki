@@ -1,0 +1,1 @@
+Documentação completa do EasyData Scan
