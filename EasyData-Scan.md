@@ -84,6 +84,7 @@
    ![Image 16](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/14.jpg)
 
 9. Para adicionar empresa é só clicar em adicionar empresa e ele pedirá para escanear o QR Code de configuração da empresa como feito no início da configuração da Aplicação.
+
    ![Image 17](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/5.jpg)
 
 10. Para excluir uma empresa basta apenas clicar em “Deletar Empresa”, após isso abrirá um popup pedindo para selecionar a empresa a ser deletada (ao deletar a empresa o histórico de itens enviados será deletado e perdido permanentemente).
@@ -136,7 +137,7 @@
 
 9.  Ao confirmar irá aprecer uma outra confirmação de certeza e ao confirmar o app irá apagar o romaneio existente e direcionar para a tela de scan do QR Code do romaneio!
 
-   ![Image 26](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/20.jpg)
+    ![Image 26](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/20.jpg)
 
 
 10. A opção de “Encerrar Romaneio” está disponível para quando todos os itens do romaneio estiverem enviados. Ao clicar na opção para encerrar, o app vai sincronizar os itens não sincronizados e deletar todos os itens do romaneio, assim limpando a listagem dos itens.
