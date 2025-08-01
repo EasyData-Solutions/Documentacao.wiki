@@ -135,6 +135,7 @@
    ![Image 26](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/19.jpg)
 
 9.  Ao confirmar irá aprecer uma outra confirmação de certeza e ao confirmar o app irá apagar o romaneio existente e direcionar para a tela de scan do QR Code do romaneio!
+
    ![Image 26](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/20.jpg)
 
 
