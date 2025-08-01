@@ -79,15 +79,19 @@
 
    ![Image 16](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/13.jpg)
 
-8. No canto superior esquerdo, há um menu que possibilita adicionar, remover e trocar de empresa (para trocar de empresa é só clicar em cima da empresa desejada), e também possibilita habilitar a aba de romaneio, onde passará a gerenciar e fazer upload de notas, boletos e outros documentos em um romaneio em específico.
+---
+
+### CONFIGURANDO EMPRESAS
+
+1. No canto superior esquerdo, há um menu que possibilita adicionar, remover e trocar de empresa (para trocar de empresa é só clicar em cima da empresa desejada), e também possibilita habilitar a aba de romaneio, onde passará a gerenciar e fazer upload de notas, boletos e outros documentos em um romaneio em específico.
 
    ![Image 16](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/14.jpg)
 
-9. Para adicionar empresa é só clicar em adicionar empresa e ele pedirá para escanear o QR Code de configuração da empresa como feito no início da configuração da Aplicação.
+2. Para adicionar empresa é só clicar em adicionar empresa e ele pedirá para escanear o QR Code de configuração da empresa como feito no início da configuração da Aplicação.
 
    ![Image 17](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/5.jpg)
 
-10. Para excluir uma empresa basta apenas clicar em “Deletar Empresa”, após isso abrirá um popup pedindo para selecionar a empresa a ser deletada (ao deletar a empresa o histórico de itens enviados será deletado e perdido permanentemente).
+3. Para excluir uma empresa basta apenas clicar em “Deletar Empresa”, após isso abrirá um popup pedindo para selecionar a empresa a ser deletada (ao deletar a empresa o histórico de itens enviados será deletado e perdido permanentemente).
 
       ![Image 18](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/15.jpg)
 
