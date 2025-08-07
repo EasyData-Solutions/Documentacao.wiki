@@ -20,7 +20,7 @@
 
 ---
 
-## Configurações
+## Primeira Configuração
 
 1. Ao abrir o app pela primeira vez você vai se deparar com uma tela que pede permissão para acessar a câmera (Clique em Permitir).
 
