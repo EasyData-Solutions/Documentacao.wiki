@@ -96,7 +96,7 @@
 ---
 
 
-### Usando a Função Romaneio
+## Usando a Função Romaneio
 
 1. Caso deseje ativar o romaneio é só clicar em “Habilitar Romaneio”, ao clicar irá recarregar a aplicação e habilitar a navegação entre o Romaneio e o Scan.
 
