@@ -1,11 +1,8 @@
 
-# Manual do usuário - EasyData Scan
+# Manual de uso
 ***EasyData Solutions***
 
-
-## EasyData Scan
-
-### INSTALAÇÃO
+## Instalação
 
 1. Localize o App “EasyData Scan” em sua loja de aplicativos.
 
@@ -24,7 +21,7 @@
 
 ---
 
-### CONFIGURAÇÃO DO APP
+## Configurações
 
 1. Ao abrir o app pela primeira vez você vai se deparar com uma tela que pede permissão para acessar a câmera (Clique em Permitir).
 
@@ -48,7 +45,24 @@
 
 ---
 
-### USANDO O SCAN
+## Configurando Nova Empresa
+
+1. No canto superior esquerdo, há um menu que possibilita adicionar, remover e trocar de empresa (para trocar de empresa é só clicar em cima da empresa desejada), e também possibilita habilitar a aba de romaneio, onde passará a gerenciar e fazer upload de notas, boletos e outros documentos em um romaneio em específico.
+
+   ![Image 16](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/14.jpg)
+
+2. Para adicionar empresa é só clicar em adicionar empresa e ele pedirá para escanear o QR Code de configuração da empresa como feito no início da configuração da Aplicação.
+
+   ![Image 17](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/5.jpg)
+
+3. Para excluir uma empresa basta apenas clicar em “Deletar Empresa”, após isso abrirá um popup pedindo para selecionar a empresa a ser deletada (ao deletar a empresa o histórico de itens enviados será deletado e perdido permanentemente).
+
+      ![Image 18](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/15.jpg)
+
+
+---
+
+## Usando a Função Scan
 
 1. Ao escanear o QR Code você será redirecionado para a tela Scan onde poderá realizar o upload de qualquer documento que desejar.
 
@@ -81,24 +95,8 @@
 
 ---
 
-### CONFIGURANDO EMPRESAS
 
-1. No canto superior esquerdo, há um menu que possibilita adicionar, remover e trocar de empresa (para trocar de empresa é só clicar em cima da empresa desejada), e também possibilita habilitar a aba de romaneio, onde passará a gerenciar e fazer upload de notas, boletos e outros documentos em um romaneio em específico.
-
-   ![Image 16](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/14.jpg)
-
-2. Para adicionar empresa é só clicar em adicionar empresa e ele pedirá para escanear o QR Code de configuração da empresa como feito no início da configuração da Aplicação.
-
-   ![Image 17](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/5.jpg)
-
-3. Para excluir uma empresa basta apenas clicar em “Deletar Empresa”, após isso abrirá um popup pedindo para selecionar a empresa a ser deletada (ao deletar a empresa o histórico de itens enviados será deletado e perdido permanentemente).
-
-      ![Image 18](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/15.jpg)
-
-
----
-
-### USANDO O ROMANEIO
+### Usando a Função Romaneio
 
 1. Caso deseje ativar o romaneio é só clicar em “Habilitar Romaneio”, ao clicar irá recarregar a aplicação e habilitar a navegação entre o Romaneio e o Scan.
 
