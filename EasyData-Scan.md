@@ -1,6 +1,5 @@
 
 # Manual de uso
-***EasyData Solutions***
 
 ## Instalação
 
