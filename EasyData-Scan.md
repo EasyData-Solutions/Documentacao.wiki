@@ -18,7 +18,7 @@
 # Visão da Solução
 **Fluxograma do app**
 
-   ![FluxoGrama](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/Fluxograma1.png)
+   ![FluxoGrama](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/Fluxograma.png)
 
 
 ***
