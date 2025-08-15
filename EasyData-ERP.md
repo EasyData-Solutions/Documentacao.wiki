@@ -4,6 +4,12 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 
 ---
 
+## **🚀 1.5.1304** – *15/08/2025*  
+**Novidades & Melhorias** 
+- 🔄 Integração Mercos: agora ficou mais limpa — o campo “Exibir B2B” foi removido da integração de produtos.
+
+---
+
 ## **🚀 1.5.1303** – *15/08/2025*  
 **Novidades & Melhorias** 
 - 📊 **Banco de Dados**: *views* otimizadas para mais velocidade e precisão.  
