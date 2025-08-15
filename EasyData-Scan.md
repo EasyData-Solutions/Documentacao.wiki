@@ -1,4 +1,4 @@
-# Histórico de Versões
+# 📢 Novidades das Últimas Versões
 * 1.1.3 **Versão Mais Recente** _(04 de Julho de 2024)_
 > Melhorias Gerais de Layout
 * 1.1.2 _(25 de Junho de 2024)_
