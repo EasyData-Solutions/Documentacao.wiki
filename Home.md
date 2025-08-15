@@ -91,7 +91,6 @@ Confira as novidades mais recentes do EasyData ERP.
 ---
 
 ## 🤝 Suporte & Comunidade
-
 - Abra uma **[Issue](https://github.com/EasyData-Solutions/Documentacao/issues/new/choose)** para relatar problemas.  
 - Consulte as **[Novidades do ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
 - Consulte as **[Novidades do EasyData Scan](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-Scan#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
@@ -109,5 +108,10 @@ Confira as novidades mais recentes do EasyData ERP.
 > Se um link aparecer “vermelho”, a página ainda não existe.
 
 ---
+
+### 📞 Entre em contato conosco
+- 📱 WhatsApp: [Clique aqui para conversar](https://wa.me/558335021103)
+- ☎️ Telefone: (83) 3044-3993
+- 📧 E-mail: [contato@easydatasolutions.com.br](mailto:contato@easydatasolutions.com.br)
 
 <p align="center">Feito com 💙 pela equipe EasyData</p>
