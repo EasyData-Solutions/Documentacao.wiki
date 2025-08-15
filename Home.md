@@ -17,7 +17,8 @@
 - 🆘 **[[Troubleshooting|Soluções de Problemas]]**
 - 🧪 **[[API-e-Webhooks|API & Webhooks]]**
 - 🗓️ **[[Roadmap]]** 
-- 📰 **[[Changelog]]**
+- 📰 **[Changelog EasyData ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)**
+- 📰 **[Changelog EasyData Scan](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-Scan#-novidades-das-%C3%BAltimas-vers%C3%B5es)**
 
 ---
 
