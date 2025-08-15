@@ -3,6 +3,19 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1305** – *15/08/2025*  
+**Novidades & Melhorias**
+- 🛒 **Pedido Externo**: correção no registro de custos nos itens, garantindo margens mais precisas e relatórios confiáveis.  
+- 💼 **Faturamento**: possibilidade de **importar pedidos de Entrega Futura**, facilitando o faturamento de negociações programadas.  
+- 📦 **Faturamento**: opção de **importar Entrega Parcial**, permitindo faturar apenas o que já foi entregue e manter controle do saldo pendente.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_FAT_IMPORT_LISTA_ENTREGA_FUTURA`  
+  - `VW_FAT_IMPORT_LISTA_ENTREGA`  
+  - `VW_ENTREGA_ITENS`  
+  - `VW_PREVENDA_GERENCIAR`  
+  - `VW_FATURAMENTO_IMPORT_PREVENDA`  
 
 ## **🚀 1.5.1304** – *15/08/2025*  
 **Novidades & Melhorias** 
