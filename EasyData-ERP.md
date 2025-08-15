@@ -1,0 +1,80 @@
+# 📢 Histórico de Versões
+Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyData**.  
+Fique por dentro e aproveite ao máximo os recursos! 🚀  
+
+---
+
+## **🚀 1.5.1303** – *15/08/2025*  
+### Novidades & Melhorias  
+- 📊 **Banco de Dados**: *views* otimizadas para mais velocidade e precisão.  
+- 🏦 Novo layout para importação de extratos OFX do **Banco do Nordeste**.  
+- 🛠️ Importação de OFX da **Caixa Econômica Federal** corrigida.  
+- 💰 No **Contas a Pagar**, se o valor pago for maior que o título, escolha aplicar como **acréscimo** ou **multa**.  
+- 🔗 Ajuste na integração de boletos Sicredi (cálculo do Nosso Número).  
+- 🌐 Área do Cliente corrigida para acesso sem falhas.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_PREVENDA_GERENCIAR`  
+
+---
+
+## **🚀 1.5.1302** – *14/08/2025*  
+### Novidades & Melhorias  
+- 🔄 Integração Mercos: tratamento para segmentos não cadastrados.  
+- 🛒 Orçamento: preço recalculado automaticamente ao alterar produto.  
+- 🔍 Pesquisa Avançada: agora é possível **salvar filtros** no Romaneio.  
+- 🚚 Filtros de veículos ajustados.  
+- 📏 Mais precisão: `VENDAS_ITENS` com 4 casas decimais na quantidade.  
+- 🛡️ Aviso de duplicidade de CNPJ/CPF de fornecedores corrigido.  
+- 🌐 API de Licença sem duplicar clientes.  
+- 🚛 MDF-e: novos campos para transportadoras e schemas atualizados.  
+- 📦 Pedido Externo sincronizando mais dados com o Mercos.  
+- 💳 Remessa bancária corrigida para alteração de vencimento.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CONTAS_RECEBER_EVOLUCAO`  
+  - `VW_ROMANEIO_MOV_ITENS`  
+  - `VW_MDF_FATURAMENTO_GERENCIAR`
+
+---
+
+## **🚀 1.5.1301** – *31/07/2025*  
+### Novidades & Melhorias  
+- 🏦 Integração Sicredi ajustada para alterações de títulos.  
+- 📊 **Gerente Financeiro**: novo relatório de **demonstrativo financeiro**.  
+- ⚖️ Pedido e Pedido Externo: *tooltip* no total de peso com **preço médio por KG**.  
+- 📋 Pedido Externo:  
+  - Função de cancelar/ocultar corrigida.  
+  - Zoom na observação para facilitar leitura.  
+  - Geração de vendas considerando operação do cliente.  
+- 🔄 Transferências entre filiais corrigidas.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CONTAS_RECEBER_EVOLUCAO`  
+  - `VW_CONTAS_PAGAR_EVOLUCAO`.
+
+---
+
+## **🚀 1.5.1300** – *28/07/2025*  
+### Novidades & Melhorias  
+- 💲 Desconto como preço final ativado por padrão para clientes que já usam essa regra.  
+- 📦 Pedido Externo calcula **ICMS desonerado** automaticamente.  
+- 🛒 PDV corrige desconto ao importar múltiplos pedidos.  
+- 🔄 Devolução: entrega vinculada criada automaticamente quando necessário.  
+
+---
+
+## **🚀 1.5.1299** – *24/07/2025*  
+### Novidades & Melhorias  
+- 💲 Configuração separada para aplicar desconto como preço final no faturamento.  
+- 📦 Opção para ignorar informações adicionais de produtos na importação.  
+- ✏️ Atualização em lote de dados adicionais no Pedido.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CAIXA`
+
+---
