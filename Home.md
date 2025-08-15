@@ -26,7 +26,7 @@
 
 Confira as novidades mais recentes do EasyData.
 
-- Consulte as **[Novidades do ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
+- Consulte as **[Novidades do EasyData ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
 - Consulte as **[Novidades do EasyData Scan](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-Scan#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
 
 ---
@@ -42,7 +42,7 @@ Confira as novidades mais recentes do EasyData.
 
 ## 🤝 Suporte & Comunidade
 - Abra uma **[Issue](https://github.com/EasyData-Solutions/Documentacao/issues/new/choose)** para relatar problemas.  
-- Consulte as **[Novidades do ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
+- Consulte as **[Novidades do EasyData ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
 - Consulte as **[Novidades do EasyData Scan](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-Scan#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
 - Sugira melhorias em **[[Roadmap]]** ou **[[Ideias]]**.  
 
