@@ -12,27 +12,19 @@
 - ⚙️ **[[Instalação-e-Atualização|Instalação & Atualização]]**
 - 🔗 **[[Integrações]]**
 - 🧩 **[[Módulos]]**
-- 🧾 **[[Faturamento]]** • 💳 **[[Financeiro]]** • 🛒 **[[Vendas]]** • 📦 **[[Estoque]]**
 - 🔐 **[[Licenciamento-e-Usuarios|Licenciamento & Usuários]]**
-- 🧠 **[[FAQ]]** • 🆘 **[[Troubleshooting|Soluções de Problemas]]**
+- 🧠 **[[FAQ]]** 
+- 🆘 **[[Troubleshooting|Soluções de Problemas]]**
 - 🧪 **[[API-e-Webhooks|API & Webhooks]]**
-- 🗓️ **[[Roadmap]]** • 📰 **[[Changelog]]**
+- 🗓️ **[[Roadmap]]** 
+- 📰 **[[Changelog]]**
 
 ---
 
-## 🧭 Navegação por Tópicos
-
-| 🚀 Introdução | 🧾 Backoffice | 📊 Relatórios & BI | 🔄 Integrações | 🧪 Tecnologia |
-|---|---|---|---|---|
-| [[Primeiros Passos]] · [[Instalação-e-Atualização|Instalação]] · [[Licenciamento-e-Usuarios|Licenças & Usuários]] | [[Faturamento]] · [[Financeiro]] · [[Vendas]] · [[Estoque]] | [[Relatorios|Relatórios]] · [[Dashboards]] · [[Indicadores]] | [[Mercos]] · [[Bancos-Boletos|Bancos & Boletos]] · [[NF-e-e-NFC-e|NF-e & NFC-e]] · [[MDFe]] | [[API-e-Webhooks]] · [[Ambiente|Ambiente]] · [[Seguranca|Segurança]] |
-
-> **Observação:** Links em **negrito** indicam áreas mais acessadas. Links com `|` usam um título diferente do nome da página (ex.: `[[Página|Título Visível]]`).
-
----
 
 ## ✨ O que há de novo
 
-Confira as novidades mais recentes do EasyData. Para detalhes completos, veja **[[Changelog]]** ou as **[Releases](https://github.com/EasyData-Solutions/EasyData_Releases/releases)**.
+Confira as novidades mais recentes do EasyData ERP.
 
 <details>
 <summary><strong>1.5.1303 — 15/08/2025</strong> (clique para ver)</summary>
@@ -89,42 +81,6 @@ Confira as novidades mais recentes do EasyData. Para detalhes completos, veja **
 
 ---
 
-## 🧭 Jornadas de Uso (comece pelo seu perfil)
-
-<details open>
-<summary><strong>👩‍💼 Administração</strong></summary>
-
-- Configurar **[[Licenciamento-e-Usuarios|usuários, perfis e permissões]]**  
-- Definir **[[Ambiente|ambiente de produção & homologação]]**  
-- Ativar integrações: [[Mercos]], [[Bancos-Boletos|Boletos]], [[NF-e-e-NFC-e|NF-e/NFC-e]], [[MDFe]]  
-- Acompanhar **[[Relatorios|Relatórios]]** e **[[Dashboards]]**  
-</details>
-
-<details>
-<summary><strong>💸 Financeiro</strong></summary>
-
-- **[[Financeiro]]** (contas a receber/pagar, conciliação)  
-- **[[Bancos-Boletos|Boletos & Remessa]]** (Caixa, Sicredi, BNB etc.)  
-- **[[Gerente-Financeiro]]** (indicadores, demonstrativos)  
-</details>
-
-<details>
-<summary><strong>🛒 Comercial & Vendas</strong></summary>
-
-- **[[Vendas]]** (pedido, orçamento, romaneio)  
-- **[[Pedido-Externo]]** (força de vendas / integração Mercos)  
-- **[[Estoque]]** (transferências, custo médio, inventário)  
-</details>
-
-<details>
-<summary><strong>🛠️ TI & Integração</strong></summary>
-
-- **[[API-e-Webhooks]]** (autenticação, exemplos de payload)  
-- **[[Ambiente|Requisitos & performance]]**  
-- **[[Seguranca|Segurança & auditoria]]**  
-</details>
-
----
 
 ## 🔎 Como encontrar rápido
 
@@ -134,31 +90,11 @@ Confira as novidades mais recentes do EasyData. Para detalhes completos, veja **
 
 ---
 
-## 🗺️ Visão Geral (Mermaid)
-
-```mermaid
-flowchart LR
-  A[Usuário] -->|Navega| B[Wiki EasyData]
-  B --> C[Primeiros Passos]
-  B --> D[Módulos]
-  B --> E[Integrações]
-  B --> F[API & Webhooks]
-  D --> D1[Faturamento]
-  D --> D2[Financeiro]
-  D --> D3[Vendas]
-  D --> D4[Estoque]
-  E --> E1[Mercos]
-  E --> E2[Bancos & Boletos]
-  E --> E3[NF-e/NFC-e]
-  E --> E4[MDFe]
-```
-
----
-
 ## 🤝 Suporte & Comunidade
 
-- Abra uma **[Issue](https://github.com/EasyData-Solutions/EasyData_Releases/issues/new/choose)** para relatar problemas.  
-- Consulte as **[Releases](https://github.com/EasyData-Solutions/EasyData_Releases/releases)** para notas técnicas.  
+- Abra uma **[Issue](https://github.com/EasyData-Solutions/Documentacao/issues/new/choose)** para relatar problemas.  
+- Consulte as **[Novidades do ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
+- Consulte as **[Novidades do EasyData Scan](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-Scan#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
 - Sugira melhorias em **[[Roadmap]]** ou **[[Ideias]]**.  
 
 > **Precisa de ajuda agora?** Veja **[[Troubleshooting|Soluções de Problemas]]** e **[[FAQ]]**.
@@ -170,7 +106,7 @@ flowchart LR
 - Uma página por tópico. Conteúdos longos: seções divididas com sumário no topo.  
 - Exemplos de API com trechos curtos e links para referências externas quando necessário.
 
-> Se um link aparecer “vermelho”, a página ainda não existe. Clique para criá-la com base no modelo de seção correspondente.
+> Se um link aparecer “vermelho”, a página ainda não existe.
 
 ---
 
