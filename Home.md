@@ -24,60 +24,10 @@
 
 ## ✨ O que há de novo
 
-Confira as novidades mais recentes do EasyData ERP.
+Confira as novidades mais recentes do EasyData.
 
-<details>
-<summary><strong>1.5.1303 — 15/08/2025</strong> (clique para ver)</summary>
-
-- 📊 Otimização de *views* de banco para mais velocidade e precisão.  
-- 🏦 Novo layout para importação OFX do **Banco do Nordeste**.  
-- 🛠️ Importação OFX da **Caixa** corrigida.  
-- 💰 **Contas a Pagar**: se o pagamento for maior que o título, escolha aplicar como **acréscimo** ou **multa**.  
-- 🔗 Boletos **Sicredi**: ajuste no cálculo do Nosso Número.  
-- 🌐 **Área do Cliente** corrigida.  
-</details>
-
-<details>
-<summary><strong>1.5.1302 — 14/08/2025</strong></summary>
-
-- 🔄 Integração **Mercos** com tratamento para segmentos não cadastrados.  
-- 🛒 Orçamento: preço recalculado ao trocar o produto.  
-- 🔍 **Pesquisa Avançada**: salvar filtros no Romaneio.  
-- 🚚 Filtros de veículos ajustados.  
-- 📏 `VENDAS_ITENS` com 4 casas decimais na quantidade.  
-- 🛡️ Duplicidade de CNPJ/CPF em **Fornecedores** corrigida.  
-- 🌐 **API Licença** sem duplicar clientes.  
-- 🚛 **MDF-e**: novos campos + schemas atualizados.  
-- 📦 **Pedido Externo** sincroniza mais dados com o Mercos.  
-- 💳 **Remessa bancária** corrigida para alteração de vencimento.  
-</details>
-
-<details>
-<summary><strong>1.5.1301 — 31/07/2025</strong></summary>
-
-- 🏦 Integração **Sicredi** ajustada (alterações de títulos).  
-- 📊 **Gerente Financeiro**: relatório de **demonstrativo financeiro**.  
-- ⚖️ **Pedido / Pedido Externo**: *tooltip* no total de peso com **preço médio por KG**.  
-- 📋 **Pedido Externo**: cancelar/ocultar corrigido; zoom na observação; geração de vendas considera a operação do cliente.  
-- 🔄 **Transferências entre filiais** corrigidas.  
-</details>
-
-<details>
-<summary><strong>1.5.1300 — 28/07/2025</strong></summary>
-
-- 💲 Desconto como **preço final** ativado por padrão para quem já usa a regra.  
-- 📦 **Pedido Externo** calcula **ICMS desonerado** automaticamente.  
-- 🛒 **PDV**: desconto correto ao importar múltiplos pedidos.  
-- 🔄 **Devolução**: cria entrega vinculada automaticamente quando necessário.  
-</details>
-
-<details>
-<summary><strong>1.5.1299 — 24/07/2025</strong></summary>
-
-- 💲 Faturamento: configuração separada para desconto como preço final.  
-- 📦 Importação: opção para ignorar informações adicionais de produtos.  
-- ✏️ **Pedido**: atualização em lote de dados adicionais.  
-</details>
+- Consulte as **[Novidades do ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
+- Consulte as **[Novidades do EasyData Scan](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-Scan#-novidades-das-%C3%BAltimas-vers%C3%B5es)** para ficar por dentro e aproveite ao máximo os recursos! 🚀.  
 
 ---
 
