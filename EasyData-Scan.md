@@ -1,3 +1,13 @@
+# Histórico de Versões
+* 1.1.3 **Versão Mais Recente** _(04 de Julho de 2024)_
+> Melhorias Gerais de Layout
+* 1.1.2 _(25 de Junho de 2024)_
+> Função Romaneio
+
+
+***
+
+
 # Compatibilidade
 ## Plataformas suportadas
 * Android _A partir 5.0_
@@ -7,11 +17,6 @@
 * Camera
 * Armazenamento
 
-## Histórico de Versões
-* 1.1.3 **Versão Mais Recente** _(04 de Julho de 2024)_
-> Melhorias Gerais de Layout
-* 1.1.2 _(25 de Junho de 2024)_
-> Função Romaneio
 
 ***
 
