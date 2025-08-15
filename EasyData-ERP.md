@@ -5,7 +5,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 
 ## **🚀 1.5.1303** – *15/08/2025*  
-### Novidades & Melhorias  
+**Novidades & Melhorias** 
 - 📊 **Banco de Dados**: *views* otimizadas para mais velocidade e precisão.  
 - 🏦 Novo layout para importação de extratos OFX do **Banco do Nordeste**.  
 - 🛠️ Importação de OFX da **Caixa Econômica Federal** corrigida.  
@@ -20,7 +20,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 
 ## **🚀 1.5.1302** – *14/08/2025*  
-### Novidades & Melhorias  
+**Novidades & Melhorias**
 - 🔄 Integração Mercos: tratamento para segmentos não cadastrados.  
 - 🛒 Orçamento: preço recalculado automaticamente ao alterar produto.  
 - 🔍 Pesquisa Avançada: agora é possível **salvar filtros** no Romaneio.  
@@ -41,7 +41,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 
 ## **🚀 1.5.1301** – *31/07/2025*  
-### Novidades & Melhorias  
+**Novidades & Melhorias**
 - 🏦 Integração Sicredi ajustada para alterações de títulos.  
 - 📊 **Gerente Financeiro**: novo relatório de **demonstrativo financeiro**.  
 - ⚖️ Pedido e Pedido Externo: *tooltip* no total de peso com **preço médio por KG**.  
@@ -59,7 +59,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 
 ## **🚀 1.5.1300** – *28/07/2025*  
-### Novidades & Melhorias  
+**Novidades & Melhorias**
 - 💲 Desconto como preço final ativado por padrão para clientes que já usam essa regra.  
 - 📦 Pedido Externo calcula **ICMS desonerado** automaticamente.  
 - 🛒 PDV corrige desconto ao importar múltiplos pedidos.  
@@ -68,7 +68,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 
 ## **🚀 1.5.1299** – *24/07/2025*  
-### Novidades & Melhorias  
+**Novidades & Melhorias**
 - 💲 Configuração separada para aplicar desconto como preço final no faturamento.  
 - 📦 Opção para ignorar informações adicionais de produtos na importação.  
 - ✏️ Atualização em lote de dados adicionais no Pedido.  
