@@ -1,7 +1,7 @@
 # 🏠 EasyData — Wiki Oficial
 
-> **Bem-vindo!** Esta é a porta de entrada para tudo do **EasyData**. Comece pelos atalhos abaixo, explore os módulos, veja o que há de novo e encontre respostas rápidas.
->
+ **Bem-vindo!** Esta é a porta de entrada para tudo do **EasyData**. Comece pelos atalhos abaixo, explore os módulos, veja o que há de novo e encontre respostas rápidas.
+
 > **Dica:** Use `Ctrl/⌘ + K` para abrir a busca do GitHub e localizar qualquer página desta wiki mais rápido.
 
 ---
