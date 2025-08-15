@@ -1,4 +1,4 @@
-# 📢 Histórico de Versões
+# 📢 Novidades das Últimas Versões
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyData**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
