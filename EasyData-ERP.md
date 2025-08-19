@@ -3,6 +3,23 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1306** – *19/08/2025*  
+**Novidades & Melhorias**
+- 🚚 **Romaneio**: nova aba para incluir **entregas** direto no romaneio, agilizando a expedição.  
+- 📦 **Entrega**: novo status **Faturado** e correções nos status **Iniciado** e **Finalizado** para refletir o progresso real.  
+- 💳 **Crédito do Cliente**: fluxo de **devolução de crédito** reestruturado — mais simples e confiável.  
+- 🧾 **Pedido**: ao importar um **Orçamento**, a **condição de pagamento** passa a constar na observação.  
+- 👤 **Cliente**: correção no carregamento do campo **Atividade**.  
+- 🛒 **Compras**: correção para carregar o **fornecedor** ao abrir a tela.  
+- 🛍️ **Pedido Externo**: correção na marcação de **produto em promoção** quando estiver dentro do período promocional.  
+
+**Banco de Dados**  
+- Atualizações nas *views*: 
+  - `VW_ROMANEIO_ENTREGA_DATAS_ITENS`  
+  - `VW_ROMANEIO_LISTA_ENTREGA_DATAS`  
+  - `VW_ENTREGA`
+
+---
 ## **🚀 1.5.1305** – *15/08/2025*  
 **Novidades & Melhorias**
 - 🛒 **Pedido Externo**: correção no registro de custos nos itens, garantindo margens mais precisas e relatórios confiáveis.  
@@ -17,12 +34,12 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
   - `VW_PREVENDA_GERENCIAR`  
   - `VW_FATURAMENTO_IMPORT_PREVENDA`  
 
+---
 ## **🚀 1.5.1304** – *15/08/2025*  
 **Novidades & Melhorias** 
 - 🔄 Integração Mercos: agora ficou mais limpa — o campo “Exibir B2B” foi removido da integração de produtos.
 
 ---
-
 ## **🚀 1.5.1303** – *15/08/2025*  
 **Novidades & Melhorias** 
 - 📊 **Banco de Dados**: *views* otimizadas para mais velocidade e precisão.  
@@ -37,7 +54,6 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
   - `VW_PREVENDA_GERENCIAR`  
 
 ---
-
 ## **🚀 1.5.1302** – *14/08/2025*  
 **Novidades & Melhorias**
 - 🔄 Integração Mercos: tratamento para segmentos não cadastrados.  
@@ -58,7 +74,6 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
   - `VW_MDF_FATURAMENTO_GERENCIAR`
 
 ---
-
 ## **🚀 1.5.1301** – *31/07/2025*  
 **Novidades & Melhorias**
 - 🏦 Integração Sicredi ajustada para alterações de títulos.  
@@ -76,7 +91,6 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
   - `VW_CONTAS_PAGAR_EVOLUCAO`.
 
 ---
-
 ## **🚀 1.5.1300** – *28/07/2025*  
 **Novidades & Melhorias**
 - 💲 Desconto como preço final ativado por padrão para clientes que já usam essa regra.  
@@ -85,7 +99,6 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 - 🔄 Devolução: entrega vinculada criada automaticamente quando necessário.  
 
 ---
-
 ## **🚀 1.5.1299** – *24/07/2025*  
 **Novidades & Melhorias**
 - 💲 Configuração separada para aplicar desconto como preço final no faturamento.  
