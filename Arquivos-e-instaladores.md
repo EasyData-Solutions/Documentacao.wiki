@@ -1,3 +1,5 @@
 # Arquivos e instaladores
 
-![Image 2](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Scan/2.jpg)
+[RustDesk Admin](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_admin.exe)
+
+[RustDesk Client](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_client.exe)
