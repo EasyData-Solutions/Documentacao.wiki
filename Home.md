@@ -51,7 +51,7 @@ Confira as novidades mais recentes do EasyData.
 
 ---
 
-### 📌 Padrões da Wiki
+## 📌 Padrões da Wiki
 - Títulos em `Pascal Case` com hífens: `Instalação-e-Atualização`, `Licenciamento-e-Usuarios`.  
 - Uma página por tópico. Conteúdos longos: seções divididas com sumário no topo.  
 - Exemplos de API com trechos curtos e links para referências externas quando necessário.
@@ -60,7 +60,7 @@ Confira as novidades mais recentes do EasyData.
 
 ---
 
-### 📞 Entre em contato conosco
+## 📞 Entre em contato conosco
 - 📱 WhatsApp: [Clique aqui para conversar](https://wa.me/558335021103)
 - ☎️ Telefone: (83) 3044-3993
 - 📧 E-mail: [contato@easydatasolutions.com.br](mailto:contato@easydatasolutions.com.br)
