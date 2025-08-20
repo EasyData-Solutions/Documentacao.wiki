@@ -7,16 +7,30 @@
 
 ## 📥 Downloads Rápidos
 
-| Categoria                | Descrição                                              | Download |
+### 💻 Suporte Remoto
+| Arquivo                | Descrição                                              | Download |
 |--------------------------|--------------------------------------------------------|----------|
 | 💻 **EasyData Suporte (Client)** | Instalador do suporte remoto acesso resumido           | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_client.exe) |
 | 🖥️ **EasyData Suporte (Admin)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_admin.exe) |
-| 🏦 **Driver Caixa**       | Driver bancário para geração de boletos/remessa         | [⬇️ Baixar](LINK_DRIVER_CAIXA) |
+
+
+### 🖨️ Drivers
+
+| Arquivo                | Descrição                                              | Download |
+|--------------------------|--------------------------------------------------------|----------|
+| 🏦 **Driver PinPad XX**       | Driver bancário para geração de boletos/remessa         | [⬇️ Baixar](LINK_DRIVER_CAIXA) |
 | 🏦 **Driver Sicredi**     | Driver bancário para integração Sicredi                 | [⬇️ Baixar](LINK_DRIVER_SICREDI) |
 | 🏦 **Driver BNB**         | Driver bancário para Banco do Nordeste                  | [⬇️ Baixar](LINK_DRIVER_BNB) |
 | 🖨️ **Epson/Elgin**        | Instalador de suporte a impressoras Epson/Elgin         | [⬇️ Baixar](LINK_DRIVER_EPSON_ELGIN) |
 | 🖨️ **Daruma**             | Configuração de impressoras Daruma                      | [⬇️ Baixar](LINK_DRIVER_DARUMA) |
-| 🗄️ **SQL Server 2016**    | Instalação do SQL Server Express 2019                   | [⬇️ Baixar](LINK_SQL2019) |
+
+
+### 🗄️ Banco de Dados
+
+| Arquivo                | Descrição                                              | Download |
+|--------------------------|--------------------------------------------------------|----------|
+| 🗄️ **SQL Server 2016**    | Instalação do SQL Server Express 2016                   | [⬇️ Baixar](LINK_SQL2016) |
+
 
 ---
 
