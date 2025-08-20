@@ -3,6 +3,27 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1308** – *20/08/2025*  
+**Novidades & Melhorias**  
+- 📦 **Contagem de Estoque**: adicionada função de **importar produtos**, acelerando o início das contagens.  
+- ✏️ **Contagem de Estoque**: agora é possível **editar a quantidade** diretamente na listagem de itens.  
+- 🛒 **Compras**: bloqueio para **excluir título de Contas a Pagar baixado**, evitando perdas de histórico financeiro.  
+- 💳 **Faturamento (Pagamento Integrado)**: **agrupa parcelas vinculadas**, simplificando a baixa e a conferência.  
+- 🧩 **Faturamento (Pagamento Integrado)**: chamada ao **TEF DLL** ajustada para maior estabilidade.  
+- 🚚 **Entrega**: bloqueio de **edição em entrega já faturada**, garantindo integridade fiscal.  
+- 🧾 **NCM**: novo **filtro** para visualizar **NCMs vinculados ou não vinculados**, facilitando conferências.  
+- 💰 **Contas a Receber**: bloqueio para **excluir registros com remessa já enviada**.  
+- 🛍️ **PDV**: nova **configuração** para **impedir importar pedido com entrega liberada**.  
+- 💼 **Faturamento**: **configuração** para **impedir importar pedido com entrega liberada**, mantendo o fluxo sob controle.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_NCM_DESCRICAO_NFE`  
+  - `VW_NCM_DESCRICAO`  
+  - `VW_PEDIDO_EXTERNO`  
+  - `VW_FAT_IMPORT_LISTA_PREVENDA`  
+
+--- 
 ## **🚀 1.5.1306** – *19/08/2025*  
 **Novidades & Melhorias**
 - 🚚 **Romaneio**: nova aba para incluir **entregas** direto no romaneio, agilizando a expedição.  
