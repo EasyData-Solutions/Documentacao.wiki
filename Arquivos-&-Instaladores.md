@@ -9,8 +9,8 @@
 
 | Categoria                | Descrição                                              | Download |
 |--------------------------|--------------------------------------------------------|----------|
-| 💻 **Suporte Remoto (Client)** | Instalador completo para estações de trabalho           | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_client.exe) |
-| 🖥️ **Suporte Remoto (Admin)**| Pacote para instalação em servidor (multiusuário)       | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_admin.exe) |
+| 💻 **EasyData Suporte (Client)** | Instalador do suporte remoto acesso resumido           | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_client.exe) |
+| 🖥️ **EasyData Suporte (Admin)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_admin.exe) |
 | 🏦 **Driver Caixa**       | Driver bancário para geração de boletos/remessa         | [⬇️ Baixar](LINK_DRIVER_CAIXA) |
 | 🏦 **Driver Sicredi**     | Driver bancário para integração Sicredi                 | [⬇️ Baixar](LINK_DRIVER_SICREDI) |
 | 🏦 **Driver BNB**         | Driver bancário para Banco do Nordeste                  | [⬇️ Baixar](LINK_DRIVER_BNB) |
