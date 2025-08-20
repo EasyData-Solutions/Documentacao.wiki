@@ -9,7 +9,7 @@
 ## ⚡ Ações Rápidas
 
 - ✅ **[[Primeiros Passos]]**
-- ⚙️ **[[Instalação-e-Atualização|Instalação & Atualização]]**
+- ⚙️ **[Arquivos & Instaladores](https://github.com/EasyData-Solutions/Documentacao/wiki/Arquivos-&-Instaladores)**
 - 🔗 **[[Integrações]]**
 - 🧩 **[[Módulos]]**
 - 🔐 **[[Licenciamento-e-Usuarios|Licenciamento & Usuários]]**
