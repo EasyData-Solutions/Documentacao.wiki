@@ -1,4 +1,4 @@
-# 🧰 EasyData — Troubleshooting
+# 🧰 Troubleshooting
 
 > Guia prático para identificar **causas prováveis** e aplicar **correções rápidas** nos erros mais comuns.  
 > Dica: use `Ctrl/⌘ + F` para buscar pelo **código do erro** (ex.: 669, 55, 491) ou por uma **palavra‑chave** (ex.: *CFOP*, *TEF*, *xMun*).
