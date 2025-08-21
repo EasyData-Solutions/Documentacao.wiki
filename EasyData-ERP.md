@@ -3,6 +3,22 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1309** – *21/08/2025*  
+**Novidades & Melhorias**  
+- 🧰 **Funções SQL**: adicionada função para criar usuários SQL.  
+- 🔎 **Busca Preço**: correção na listagem de estoque no Busca Preço.  
+- 📋 **Ficha de Estoque**: correção na listagem de **Entradas Filiais**.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_FICHA_INTEGRACAO_ENVIADAS`  
+  - `VW_ESTOQUE_LOCAIS_GERENCIAR`  
+  - `VW_MDF_CTE_LISTA`  
+  - `VW_FATURAMENTO_GERAL_CALC`  
+  - `VW_FATURAMENTO_GERAL`  
+  - `VW_MDF_FATURAMENTO_GERENCIAR`  
+
+---
 ## **🚀 1.5.1308** – *20/08/2025*  
 **Novidades & Melhorias**  
 - 📦 **Contagem de Estoque**: adicionada função de **importar produtos**, acelerando o início das contagens.  
