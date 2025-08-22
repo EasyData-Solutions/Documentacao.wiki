@@ -1,10 +1,7 @@
 # 📢 Novidades das Últimas Versões  
 
-## 🚀 **1.1.3 – Versão Mais Recente (04/07/2024)**  
-- 🎨 Melhorias gerais de **layout**.  
-
-## 🚀 **1.1.2 – (25/06/2024)**  
-- 📦 Adicionada função **Romaneio**.  
+## 🚀 **1.0.0 – Versão Mais Recente (04/07/2024)**  
+- 🎨 Melhorias gerais de **layout**.   
 
 ---
 
