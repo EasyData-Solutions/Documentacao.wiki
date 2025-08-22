@@ -98,6 +98,7 @@
    - ➕ Adicionar Romaneio  
    - 🔚 Encerrar Romaneio  
    - 🔄 Trocar Empresa
+
    ![Image 25](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Entregas/9%20(C%C3%B3pia).jpg)  
 
 7. Para **encerrar um romaneio**, todos os itens devem estar enviados. O app sincronizará os pendentes e limpará a listagem.  
