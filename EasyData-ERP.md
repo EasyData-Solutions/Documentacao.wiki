@@ -3,6 +3,19 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1310** – *22/08/2025*  
+**Novidades & Melhorias**  
+- 💳 **Crédito do Cliente**: melhoria no fluxo de **exclusão de crédito**, tornando a operação mais segura e previsível.
+- 🛒 **Compras**: correção na verificação de **títulos de Contas a Pagar baixados**, evitando operações inconsistentes.
+- 🚚 **Entrega**: reforçado o **bloqueio de edição** quando já existe **NF emitida**, preservando a integridade fiscal.
+- ✅ **Conferência de Pedido**: **reestruturação da “conferência rápida”**, deixando o processo mais direto e confiável.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `QS_COMISSAO_DEVOLUCAO`
+  - `QS_CONFERENCIA` 
+
+---
 ## **🚀 1.5.1309** – *21/08/2025*  
 **Novidades & Melhorias**  
 - 🧰 **Funções SQL**: adicionada função para criar usuários SQL.  
