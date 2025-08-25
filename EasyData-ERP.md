@@ -3,6 +3,20 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1312** – *25/08/2025*  
+**Novidades & Melhorias**  
+- 🚛 **CT-e**: bloqueio para **impedir reimportar XML** já importado — evita duplicidades no histórico.  
+- 📂 **CT-e**: nova função **Abrir XML** para inspeção rápida do arquivo.  
+- 🚚 **MDF-e**: correção na importação de **CT-e** quando as cidades de **carregamento/descarregamento** vinham **invertidas**.  
+- 🔄 **MDF-e**: melhorias gerais na **importação de CT-e**, tornando o processo mais estável e consistente.  
+- 📂 **MDF-e**: nova função **Abrir XML** para visualizar o conteúdo importado.  
+
+---
+## **🚀 1.5.1311** – *23/08/2025*  
+**Novidades & Melhorias**  
+- 🚛 **CT-e**: correção no **campo de valor do ICMS**, garantindo exibição/cálculo fiel nos conhecimentos de transporte. :contentReference[oaicite:0]{index=0}
+
+---
 ## **🚀 1.5.1310** – *22/08/2025*  
 **Novidades & Melhorias**  
 - 💳 **Crédito do Cliente**: melhoria no fluxo de **exclusão de crédito**, tornando a operação mais segura e previsível.
