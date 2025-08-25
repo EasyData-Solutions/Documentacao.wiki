@@ -14,7 +14,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 ## **🚀 1.5.1311** – *23/08/2025*  
 **Novidades & Melhorias**  
-- 🚛 **CT-e**: correção no **campo de valor do ICMS**, garantindo exibição/cálculo fiel nos conhecimentos de transporte. :contentReference[oaicite:0]{index=0}
+- 🚛 **CT-e**: correção no **campo de valor do ICMS**, garantindo exibição/cálculo fiel nos conhecimentos de transporte.
 
 ---
 ## **🚀 1.5.1310** – *22/08/2025*  
