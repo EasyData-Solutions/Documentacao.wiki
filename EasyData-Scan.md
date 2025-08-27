@@ -1,6 +1,6 @@
 # 📢 Novidades das Últimas Versões  
 
-## 🚀 **1.1.3 – Versão Mais Recente (04/07/2024)**  
+## 🚀 **1.1.3 – Versão Mais Recente (20/08/2025)**  
 - 🎨 Melhorias gerais de **layout**.  
 
 ---
