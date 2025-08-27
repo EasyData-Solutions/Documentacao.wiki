@@ -9,6 +9,7 @@
 ## ⚡ Ações Rápidas
 
 - ✅ **[[Primeiros Passos]]**
+- 📢 **[Avisos Oficiais](https://github.com/EasyData-Solutions/Documentacao/wiki/Avisos)**
 - ⚙️ **[Arquivos & Instaladores](https://github.com/EasyData-Solutions/Documentacao/wiki/Arquivos-&-Instaladores)**
 - 🔗 **[[Integrações]]**
 - 🧩 **[[Módulos]]**
