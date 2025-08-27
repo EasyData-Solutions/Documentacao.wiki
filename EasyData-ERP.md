@@ -3,6 +3,20 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1314** – *25/08/2025*  
+**Novidades & Melhorias**  
+- 🚚 **MDF-e**: correção na importação de **romaneio** para MDF-e quando há **Movimento de Estoque**, garantindo um fluxo consistente na expedição. 
+
+---
+## **🚀 1.5.1313** – *25/08/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Pedido**: a **observação do cliente** agora aparece diretamente na tela do pedido — mais contexto na hora de atender.  
+- 💳 **Crédito do Cliente**: mensagens de erro revisadas para comunicações mais claras e sem ruído.  
+- 📂 **Conhecimento de Frete (CT-e)**: nova ação **Abrir XML**, facilitando a conferência rápida do arquivo.  
+- 🚚 **MDF-e**: correção na importação de **romaneio** quando há **Movimento de Estoque**, garantindo consistência do fluxo.  
+- 📦 **Romaneio**: **totalizadores** de movimento de estoque ajustados para refletirem os valores corretos.  
+
+---
 ## **🚀 1.5.1312** – *25/08/2025*  
 **Novidades & Melhorias**  
 - 🚛 **CT-e**: bloqueio para **impedir reimportar XML** já importado — evita duplicidades no histórico.  
