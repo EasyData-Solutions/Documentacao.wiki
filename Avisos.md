@@ -54,3 +54,5 @@ Padronizar o uso dos modelos fiscais, aumentar a transparência e melhorar a efi
 - 📱 WhatsApp: **(83) 3502-1103** — [Clique para conversar](https://wa.me/558335021103)  
 - ☎️ Telefone: **(83) 3044-3993**  
 - 📧 E-mail: **contato@easydatasolutions.com.br**
+
+<p align="center">Feito com 💙 pela equipe EasyData</p>
