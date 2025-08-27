@@ -2,6 +2,7 @@
 
 ## 🚀 **1.0.1 – Versão Mais Recente (26/08/2025)**
 - 🔃 Melhorias Sincronização dos itens enviados do romaneio **Funções**.     
+- 🔃 Função de Sincronizar Romaneio **Funções**.    
 
 ## 🚀 **1.0.0 – Lançamento (19/08/2025)**  
 - 🎨 Melhorias gerais de **layout**.
