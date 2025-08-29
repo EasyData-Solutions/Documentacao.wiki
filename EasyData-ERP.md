@@ -1,7 +1,36 @@
 # 📢 Novidades das Últimas Versões
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyData**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
+
 ---
+## **🚀 1.5.1315** – *29/08/2025*  
+**Novidades & Melhorias**  
+- 💳 **Contas a Receber**: títulos **baixados ficam bloqueados** para não entrarem em renegociação.  
+- 🔐 **Login**: a **versão do sistema** é exibida mesmo **sem conexão** com o banco.  
+- 📦 **Contagem de Estoque**: correção na **exclusão de itens**.  
+- 👤 **Clientes**: envio da permissão **“Bloquear Edição do cliente”**.  
+- 🛡️ **Permissões**: envio do **alias** das permissões para entendimento mais claro.  
+- 🧾 **Pedido**: verificação quando houver **romaneio vinculado**; novas **mensagens de liberação** mais objetivas; inclusão da **calculadora de M²**.  
+- 🚛 **CT-e**: correção na emissão com **CST 60**.  
+- 🚚 **Romaneio**:  
+  - ajuste nos **totalizadores de entrega** que apareciam zerados;  
+  - correção para **geração das NFs de entrega**;  
+  - **impressão** das entregas **em lote**;  
+  - impressão do **romaneio simplificado/detalhado** com informações de entrega.  
+- 🧾 **Faturamento**: melhora na visualização dos **status** (Cancelada, Denegada, Inutilizada, Devolvida).  
+- 🧾 **NFC-e**: melhora na visualização dos **status** (Cancelada, Inutilizada).  
+- 🚚 **MDF-e**: melhora na visualização dos **status** (Cancelado, Encerrado).  
+- 🛍️ **Produtos**: **filtro** para exibir **itens promocionais** na tela de produtos.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `QS_LISTAGEM_UNION`  
+  - `VW_ROMANEIO_ENTREGA_DATAS_ITENS`  
+  - `VW_ENTREGA_SALDO`  
+  - `VW_ENTREGA_ENTREGUE`  
+  - `VW_ENTREGA_PEDIDO`  
+  - `VW_PREVENDA_ITENS`  
+
 
 ---
 ## **🚀 1.5.1314** – *25/08/2025*  
