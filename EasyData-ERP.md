@@ -3,6 +3,24 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1317** – *30/08/2025*  
+**Novidades & Melhorias**  
+- 🚚 **Entrega**: ao **excluir a entrega**, o **pedido é liberado** novamente para uma **nova entrega**.  
+- 🧾 **Faturamento**: **correção na importação de entregas**, evitando falhas e pendências no fluxo.  
+- 📦 **Romaneio**: **correção na geração das notas de entrega**, garantindo emissão consistente.  
+
+---
+## **🚀 1.5.1316** – *29/08/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Faturamento**: correção na importação de **Entrega Futura** e **Entrega**, garantindo o fluxo correto.  
+- 🧾 **Faturamento**: ao **cancelar** um documento, os **registros de entrega** são liberados corretamente.  
+- 🧾 **Faturamento**: ao **inutilizar** um documento, os **registros de entrega** são liberados corretamente.  
+- 💳 **Contas a Receber**: bloqueio para **renegociação** quando o **título já está baixado**, evitando inconsistências.  
+- 📦 **Contagem**: produtos **desativados** não aparecem mais na **importação de produtos**, mantendo a listagem limpa.  
+- 🧾 **Pedido**: a **Calculadora de M²** agora **reinicia o cálculo** a cada item (não continua o histórico anterior).  
+- 🧾 **Pedido**: ao **adicionar produto pelo código**, a **Calculadora de M²** é acionada automaticamente quando configurado.  
+
+---
 ## **🚀 1.5.1315** – *29/08/2025*  
 **Novidades & Melhorias**  
 - 💳 **Contas a Receber**: títulos **baixados ficam bloqueados** para não entrarem em renegociação.  
