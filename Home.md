@@ -34,7 +34,7 @@ Confira as novidades mais recentes do EasyData.
 ---
 ## 🗓️ Destaques do Mês — **Agosto/2025**
 
-> Principais novidades que chegaram ao EasyData no mês. Para o detalhe completo, veja o **[[Changelog]]** ou as **Releases**.
+> Principais novidades que chegaram ao EasyData no mês. Para o detalhe completo, veja o **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-resumo-de-atualiza%C3%A7%C3%B5es-agosto2025)**.
 
 <details open>
 <summary><strong>💼 Faturamento</strong></summary>
