@@ -93,19 +93,6 @@ Confira as novidades mais recentes do EasyData.
 - Envio do **alias** das permissões e controle **“Bloquear edição do cliente”**.  
 </details>
 
----
-
-### 🔗 Releases de Agosto/2025
-15/08 — [1.5.1304](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1304) · [1.5.1305](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1305)  
-19/08 — [1.5.1306](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1306)  
-20/08 — [1.5.1308](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1308)  
-21/08 — [1.5.1309](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1309)  
-22/08 — [1.5.1310](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1310)  
-23/08 — [1.5.1311](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1311)  
-25/08 — [1.5.1312](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1312) · [1.5.1313](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1313) · [1.5.1314](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1314)  
-29/08 — [1.5.1315](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1315) · [1.5.1316](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1316)  
-30/08 — [1.5.1317](https://github.com/EasyData-Solutions/EasyData_Releases/releases/tag/1.5.1317)
-
 
 ---
 ## 🔎 Como encontrar rápido
