@@ -3,6 +3,16 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1323** – *02/09/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Orçamento**: adicionada **Calculadora de M²** para facilitar o lançamento de itens que usam metragem (mais agilidade e menos erros).
+
+---
+## **🚀 1.5.1322** – *02/09/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Pedido**: correção na **Calculadora de M²**, garantindo cálculos mais consistentes ao lançar itens.
+
+---
 ## **🚀 1.5.1321** – *02/09/2025*  
 **Novidades & Melhorias**  
 - 🧾 **Faturamento / Contas a Receber**: ao processar a **NF-e**, o **terminal** utilizado passa a ser **vinculado automaticamente** ao título em **Contas a Receber** — facilita conciliação por terminal e relatórios financeiros. :contentReference[oaicite:0]{index=0}
