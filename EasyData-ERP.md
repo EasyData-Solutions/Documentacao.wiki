@@ -36,6 +36,71 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
   - `VW_TRIBUTACAO_NCM_DESCRICAO`
 
 ---
+# 📅 Resumo de Atualizações (Agosto/2025)
+
+> Consolidado das melhorias e correções publicadas em **agosto de 2025**.  
+> Para detalhes completos, acesse as notas de cada versão.
+
+---
+## ⭐ Destaques do mês (Novidades & Melhorias)
+
+- 💼 **Faturamento**
+  - Importação de **Entrega Futura** e **Entrega Parcial** diretamente no faturamento.
+  - **Liberação automática** dos registros de entrega ao **cancelar/inutilizar** documentos.
+  - Ajustes e melhorias de **status** (Cancelada, Denegada, Inutilizada, Devolvida) e estabilidade no **Pagamento Integrado** (agrupamento de parcelas / chamada TEF DLL).
+
+- 🧾 **Pedido & Pedido Externo**
+  - **Custos dos itens** corrigidos no Pedido Externo (margens mais fiéis).
+  - **Observação do cliente** visível na tela de pedido.
+  - **Calculadora de M²** adicionada e com comportamento reinicial por item; acionamento automático ao lançar por código (quando configurado).
+  - Promoções aplicadas corretamente **dentro do período**.
+
+- 🚚 **Romaneio & Entrega**
+  - Nova **aba de Entregas** no Romaneio e **status** refinados (Iniciado/Finalizado/Faturado).
+  - **Bloqueio de edição** quando a entrega já está **faturada**; ao **excluir** entrega, o **pedido é liberado** para nova entrega.
+  - Correções nos **totalizadores**, **geração de NFs de entrega** e **impressão em lote**.
+
+- 🚛 **CT-e & MDF-e**
+  - Ação **Abrir XML** (CT-e/MDF-e) para conferência rápida.
+  - Emissão CT-e (ex.: **CST 60**) e **importação de CT-e** mais estáveis; correções em cenários de **romaneio com movimento de estoque** para MDF-e.
+
+- 🗃️ **Compras, Estoque & NCM**
+  - **Contagem de estoque**: importar produtos, editar quantidade em linha e correções na exclusão de itens.
+  - **Compras**: bloqueio para excluir **título já baixado** (histórico preservado).
+
+- 💳 **Financeiro**
+  - Fluxo de **crédito do cliente** (devolução/exclusão) reestruturado.
+  - **Contas a Receber**: títulos **baixados** bloqueados para **renegociação**.
+
+- 🔐 **Acesso & Usabilidade**
+  - **Versão do sistema** exibida no **login** mesmo **sem conexão** com o banco.
+  - Envio do **alias** das permissões e controle **“Bloquear edição do cliente”**.
+
+---
+
+## 🧩 Banco de Dados
+**Atualizações nas *views* (amostra do mês):**  
+`VW_PREVENDA_GERENCIAR`, `VW_FATURAMENTO_IMPORT_PREVENDA`,  
+`VW_FAT_IMPORT_LISTA_ENTREGA_FUTURA`, `VW_FAT_IMPORT_LISTA_ENTREGA`,  
+`VW_ENTREGA`, `VW_ENTREGA_ITENS`, `VW_ENTREGA_SALDO`, `VW_ENTREGA_ENTREGUE`, `VW_ENTREGA_PEDIDO`,  
+`VW_ROMANEIO_ENTREGA_DATAS_ITENS`, `VW_ROMANEIO_LISTA_ENTREGA_DATAS`,  
+`VW_PEDIDO_EXTERNO`, `VW_PREVENDA_ITENS`,  
+`VW_NCM_DESCRICAO_NFE`, `VW_NCM_DESCRICAO`,  
+`QS_COMISSAO_DEVOLUCAO`, `QS_CONFERENCIA`, `QS_LISTAGEM_UNION`,  
+`VW_FATURAMENTO_GERAL`, `VW_FATURAMENTO_GERAL_CALC`, `VW_MDF_CTE_LISTA`, `VW_ESTOQUE_LOCAIS_GERENCIAR`, `VW_FICHA_INTEGRACAO_ENVIADAS`.
+
+> Observação: a lista acima destaca as principais *views* alteradas; consulte cada release para a relação completa.
+
+---
+
+## 🧭 Próximos passos recomendados
+- Revisar rotinas de **faturamento com entregas programadas** (Entrega Futura/Parcial).  
+- Padronizar uso da **aba de Entregas** no Romaneio e treinar a equipe.  
+- Validar integrações **CT-e/MDF-e** após as melhorias de importação/consulta de XML.  
+- Atualizar procedimentos de **crédito do cliente** e **renegociação** conforme os novos bloqueios.
+
+
+---
 ## **🚀 1.5.1317** – *30/08/2025*  
 **Novidades & Melhorias**  
 - 🚚 **Entrega**: ao **excluir a entrega**, o **pedido é liberado** novamente para uma **nova entrega**.  
