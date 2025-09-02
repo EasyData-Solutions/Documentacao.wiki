@@ -3,6 +3,11 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1321** – *02/09/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Faturamento / Contas a Receber**: ao processar a **NF-e**, o **terminal** utilizado passa a ser **vinculado automaticamente** ao título em **Contas a Receber** — facilita conciliação por terminal e relatórios financeiros. :contentReference[oaicite:0]{index=0}
+
+---
 ## **🚀 1.5.1320** – *01/09/2025*  
 **Novidades & Melhorias**  
 - 💳 **Contas a Receber**: correção na **renegociação de títulos**, evitando inconsistências.  
