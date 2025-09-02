@@ -3,6 +3,39 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1320** – *01/09/2025*  
+**Novidades & Melhorias**  
+- 💳 **Contas a Receber**: correção na **renegociação de títulos**, evitando inconsistências.  
+- 🧾 **Faturamento**: ajuste na **Nota Técnica** para títulos **à vista** com vencimento no **mesmo dia**.  
+- 🧾 **Faturamento**: ajuste na **Nota Técnica** para títulos de **Cartão/PIX**, com envio da **tag `card`** conforme especificação.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CONTAS_RECEBER`  
+
+---
+## **🚀 1.5.1319** – *01/09/2025*  
+**Novidades & Melhorias**  
+- 💳 **PIX (Banco do Brasil)**: correção na validação de **certificados** armazenados no **banco de dados**, garantindo confirmações de pagamento sem falhas.  
+- 🗃️ **Banco de Dados**: ajuste no **vínculo** entre a *view* de **pré-venda itens** e o **saldo de entrega**, evitando divergências nos totais.  
+- 🖨️ **Impressão**: atalho **CTRL+P** corrigido para acionar a **impressão** imediatamente.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_PREVENDA_ITENS`  
+
+---
+## **🚀 1.5.1318** – *01/09/2025*  
+**Novidades & Melhorias**  
+- 🚚 **Romaneio**: correção nos valores de **FCP** ao gerar as notas. :contentReference[oaicite:0]{index=0}  
+- 🧾 **NCM**: inclusão dos campos **FCP** e **FCP ST** para regras da **NFC-e**. :contentReference[oaicite:1]{index=1}  
+- 🧾 **NFC-e**: cálculo dos campos de **FCP** e **FCP ST** implementado. :contentReference[oaicite:2]{index=2}  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_TRIBUTACAO_NCM_DESCRICAO`
+
+---
 ## **🚀 1.5.1317** – *30/08/2025*  
 **Novidades & Melhorias**  
 - 🚚 **Entrega**: ao **excluir a entrega**, o **pedido é liberado** novamente para uma **nova entrega**.  
