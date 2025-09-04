@@ -3,6 +3,14 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1325** – *04/09/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Conferência de Pedido**: correção para **inserir itens após conferir todos os itens**; ajuste na **mensagem** ao tentar alterar **pedido faturado** (orientação mais clara).  
+- 💳 **Cartões (Faturamento / Pedido / CT-e)**: **cálculo do 1º vencimento** agora considera os **dias do cartão selecionado**.  
+- 💳 **Contas a Receber (Renegociação / Avulso)**: aplicado o mesmo **cálculo do 1º vencimento** com base nos **dias do cartão**.  
+- 🚚 **Entrega Parcial**: **bloqueada a exclusão** quando a entrega **já estiver faturada**, preservando o fluxo fiscal.  
+
+---
 ## **🚀 1.5.1324** – *04/09/2025*  
 **Novidades & Melhorias**  
 - 📦 **Contagem de Estoque**: importação de **arquivo de contagem**, agilizando o início das contagens.  
