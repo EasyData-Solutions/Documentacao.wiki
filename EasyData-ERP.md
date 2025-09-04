@@ -3,6 +3,26 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1324** – *04/09/2025*  
+**Novidades & Melhorias**  
+- 📦 **Contagem de Estoque**: importação de **arquivo de contagem**, agilizando o início das contagens.  
+- 🛒 **PDV**: motivo de **contingência offline** definido automaticamente e **validação de mínimo de caracteres** ao finalizar em contingência.  
+- 🧾 **NF-e / NFC-e (Cartões)**: correção do **CNPJ da operadora de cartão** no XML.  
+- 🧩 **Contagem de Estoque**: suporte ao **cadastro de produtos novos com código zerado**.  
+- ✅ **Conferência de Pedido**: bloqueio aplicado **somente na finalização** quando houver alterações em **pedido faturado** e no **Movimento de Estoque – Saída**.  
+- 📄 **Romaneio**: correção na **impressão do romaneio detalhado**.  
+- 🗃️ **Pedido (Impostos do Item)**: criado **índice único** para evitar duplicidades.  
+- 👤 **Cliente**: adicionada opção de **IE isento** no cadastro.  
+- 🚚 **Entrega**: bloqueio para **excluir entrega faturada**; ao excluir entrega, o pedido tem a flag **Entrega liberada** desmarcada.  
+- 💳 **Cartões & Prazo/Parcelas**: ao selecionar **cartão**, os campos de **prazo/parcelas/intervalo** são **preenchidos automaticamente** e **desabilitados** em **Pedido, Faturamento, CT-e** e **Contas a Receber (Avulso/Renegociação)**.  
+- 💸 **Cartões**: nova funcionalidade de **cartão antecipado**.  
+- 💰 **Contas a Receber**: correção na **renegociação de títulos de filiais**.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CARTOES`
+
+---
 ## **🚀 1.5.1323** – *02/09/2025*  
 **Novidades & Melhorias**  
 - 🧾 **Orçamento**: adicionada **Calculadora de M²** para facilitar o lançamento de itens que usam metragem (mais agilidade e menos erros).
