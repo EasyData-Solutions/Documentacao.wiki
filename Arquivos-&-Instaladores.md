@@ -14,6 +14,13 @@
 | 🖥️ **EasyData Suporte (Admin)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_admin.exe) |
 
 
+### 💻 TEF
+| Arquivo                | Descrição                                              | Download |
+|--------------------------|--------------------------------------------------------|----------|
+| 💻 **Instalador ClienteTEF** | Instalador do Gerenciador Padrão           | [⬇️ Baixar](https://arquivosmultipluscard.com.br/portal/instalacaoclienttef.zip) |
+| 💻 **Instalador ClienteD** | Arquivo DLL do Cliente D           | [⬇️ Baixar](https://arquivosmultipluscard.com.br/portal/clientd.zip |
+
+
 ### 🖨️ Drivers
 
 | Arquivo                | Descrição                                              | Download |
