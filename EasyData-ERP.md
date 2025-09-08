@@ -3,6 +3,26 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1326** – *08/09/2025*  
+**Novidades & Melhorias**  
+- 🛒 **PDV**: prevenção de **loop** na mensagem de **vencimento do PIX**.  
+- 🛒 **PDV**: bloqueio para **importar pedido cancelado** via atalho.  
+- 💵 **Cabeçalho**: campo **Dólar** agora com **4 casas decimais**.  
+- 👤 **Clientes**: habilitada a função **Bloquear desconto na venda** em **Pedido, Orçamento e Faturamento**.  
+- 🧾 **Pedido**: **atalho de desconto** para agilizar concessões.  
+- 🧾 **Orçamento**: **atalho de desconto** disponível.  
+- 🧰 **Mensagens de erro**: correção quando há **duas mensagens** ao mesmo tempo (botões **OK/Cancelar** voltam a responder), com melhorias gerais.  
+- 💼 **Contas a Pagar**: correção na **baixa parcial** quando **não há usuário selecionado** e validações ao adicionar financeiro.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_ORCAMENTOS_ITENS`  
+  - `QS_CLIENTES_POSITIVADOS`  
+  - `QS_PREVENDA_LUCRATIVIDADE_GERAL`  
+  - `VW_FATURAMENTO_GERAL_CALC`
+
+
+---
 ## **🚀 1.5.1325** – *04/09/2025*  
 **Novidades & Melhorias**  
 - 🧾 **Conferência de Pedido**: correção para **inserir itens após conferir todos os itens**; ajuste na **mensagem** ao tentar alterar **pedido faturado** (orientação mais clara).  
