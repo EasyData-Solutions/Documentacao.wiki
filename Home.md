@@ -11,7 +11,7 @@
 - ✅ **[[Primeiros Passos]]**
 - 📢 **[Avisos Oficiais](https://github.com/EasyData-Solutions/Documentacao/wiki/Avisos)**
 - ⚙️ **[Arquivos & Instaladores](https://github.com/EasyData-Solutions/Documentacao/wiki/Arquivos-&-Instaladores)**
-- 🔗 **[[Integrações]]**
+- 🔗 **[Integrações](https://github.com/EasyData-Solutions/Documentacao/wiki/Integra%C3%A7%C3%B5es)**
 - 🧩 **[[Módulos]]**
 - 🔐 **[[Licenciamento-e-Usuarios|Licenciamento & Usuários]]**
 - 🧠 **[[FAQ]]** 
