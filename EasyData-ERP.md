@@ -3,6 +3,22 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.5.1327** – *10/09/2025*  
+**Novidades & Melhorias**  
+- 🛍️ **Pedido Externo**: geração de vendas agora **respeita regras de cálculo condicional**, evitando diferenças nos totais.
+- 🧾 **Faturamento**: correção no **bloqueio de desconto por cliente** — a regra passa a ser aplicada de forma consistente.
+- 🧾 **Faturamento**: ao processar a **NF**, o sistema **vincula ao caixa aberto**, facilitando o controle de caixa. 
+- 👤 **Clientes (Atualização em lote)**: incluído o campo **“Bloquear desconto”** para padronizar políticas comerciais em massa.
+- 🧮 **Orçamento (Impressão)**: ajustes de impressão exibem corretamente **largura × altura × quantidade de peças**.
+- 🚚 **Entrega (Impressão)**: melhoria na impressão para mostrar **largura × altura × quantidade de peças** sem distorções.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_ENTREGA_ITENS`  
+  - `VW_ENTREGA_PEDIDO`  
+  - `VW_ENTREGA_SALDO`
+
+---
 ## **🚀 1.5.1326** – *08/09/2025*  
 **Novidades & Melhorias**  
 - 🛒 **PDV**: prevenção de **loop** na mensagem de **vencimento do PIX**.  
