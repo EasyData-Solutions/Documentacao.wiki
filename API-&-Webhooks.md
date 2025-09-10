@@ -1,4 +1,4 @@
-# 🧩 API & Webhooks — EasyData
+# 🧩 API & Webhooks
 
 > Integre o EasyData aos seus sistemas com **APIs REST** e **Webhooks** seguros e escaláveis.  
 > Aqui você encontra **links oficiais**, **conceitos**, **padrões** e **exemplos práticos** para começar rápido.
