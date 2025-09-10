@@ -16,7 +16,7 @@
 - 🔐 **[[Licenciamento-e-Usuarios|Licenciamento & Usuários]]**
 - 🧠 **[[FAQ]]** 
 - 🆘 **[Troubleshooting & Soluções de Problemas](https://github.com/EasyData-Solutions/Documentacao/wiki/Troubleshooting)**
-- 🧪 **[[API-e-Webhooks & API & Webhooks]]**
+- 🧩 **[API & Webhooks](https://github.com/EasyData-Solutions/Documentacao/wiki/API-&-Webhooks)**
 - 🗓️ **[[Roadmap]]** 
 - 📰 **[Changelog EasyData ERP](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es)**
 - 📰 **[Changelog EasyData Scan](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-Scan#-novidades-das-%C3%BAltimas-vers%C3%B5es)**
