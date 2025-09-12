@@ -17,8 +17,9 @@
 ### 💻 TEF
 | Arquivo                | Descrição                                              | Download |
 |--------------------------|--------------------------------------------------------|----------|
-| 💻 **Instalador ClienteTEF** | Instalador do Gerenciador Padrão           | [⬇️ Baixar](https://arquivosmultipluscard.com.br/portal/instalacaoclienttef.zip) |
-| 💻 **Instalador ClienteD** | Arquivo DLL do Cliente D           | [⬇️ Baixar](https://arquivosmultipluscard.com.br/portal/clientd.zip)|
+| 💻 **Instalador ClienteTEF** | Instalador do Gerenciador Padrão                   | [⬇️ Baixar](https://arquivosmultipluscard.com.br/portal/instalacaoclienttef.zip)|
+| 💻 **Instalador ClienteD** | Arquivo DLL do Cliente D                             | [⬇️ Baixar](https://arquivosmultipluscard.com.br/portal/clientd.zip)|
+| 💻 **Instalador VPN** | Arquivo VPN Sitef                                         | [⬇️ Baixar](https://arquivosmultipluscard.com.br/portal/clientd.zip)|
 
 
 ### 🖨️ Drivers
