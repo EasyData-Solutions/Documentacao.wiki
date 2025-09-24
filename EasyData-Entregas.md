@@ -56,11 +56,10 @@
    ![Image 5](https://github.com/EasyData-Solutions/Documentacao/blob/main/Manual%20EasyData%20Entregas%20Novo/2.jpg?raw=true)  
 
 3. No sistema EasyData, abra o **cadastro do usuário** desejado.  
-   ![Image 6](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Entregas/5.png)  
+   ![Image 6](https://github.com/EasyData-Solutions/Documentacao/blob/main/Manual%20EasyData%20Entregas%20Novo/5.0.png?raw=true)
 
 4. Clique em **EasyData Scan** para exibir o QR Code.  
-   ![Image 7](https://raw.githubusercontent.com/EasyData-Solutions/Documentacao/refs/heads/main/Manual%20EasyData%20Entregas/6.png)  
-
+   ![Image 7](https://github.com/EasyData-Solutions/Documentacao/blob/main/Manual%20EasyData%20Entregas%20Novo/6.0.png?raw=true)
 5. Aponte a câmera do app para o QR Code exibido. Após o escaneamento, as informações do usuário serão carregadas automaticamente.  
    ![Image 8](https://github.com/EasyData-Solutions/Documentacao/blob/main/Manual%20EasyData%20Entregas%20Novo/3.jpg?raw=true)  
 
@@ -113,7 +112,7 @@ No menu superior direito temos:
 
 5. Preencha os dados solicitados e clique em **Concluir**. Em seguida, informe o **recebedor** do pedido.  
    ![Image 24.0](https://github.com/EasyData-Solutions/Documentacao/blob/main/Manual%20EasyData%20Entregas%20Novo/13.jpg?raw=true)
-   
+
    ![Image 24](https://github.com/EasyData-Solutions/Documentacao/blob/main/Manual%20EasyData%20Entregas%20Novo/14.jpg?raw=true)  
 
 6. Após informar o recebedor, clique em **Avançar** para realizar o **escaneamento dos documentos necessários** (mínimo: uma nota fiscal).  
