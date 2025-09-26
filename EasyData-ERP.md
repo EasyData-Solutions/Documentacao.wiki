@@ -3,6 +3,15 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.6.1329** – *26/09/2025*  
+**Novidades & Melhorias**  
+- 🗄️ **Banco de Dados**: correção no processo de **atualização/migração**, garantindo execução estável do update em todos os ambientes.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - *Sem alterações nesta versão.*  
+
+---
 ## **🚀 1.6.1328** – *26/09/2025*  
 **Novidades & Melhorias**  
 - 🔐 **Permissões**: preparação para **controle por plano**, abrindo caminho para regras mais granulares.  
