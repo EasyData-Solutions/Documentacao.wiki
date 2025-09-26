@@ -15,7 +15,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 - 👥 **Usuários**: nova aba **Vendas Externas** para configurar parâmetros dos usuários vinculados ao módulo.  
 - 🏛️ **Reforma Tributária (RTC)**: parametrização para **destacar os novos tributos** nas **NF-e/NFC-e**.  
 - 🧾 **NFC-e**: correção da **sobreposição de texto** no campo **Status**.  
-- 🧾 **NCM**: **atualização em lote** das regras da **NF-e** para agilizar ajustes massivos.  
+- 🧾 **NCM**: **atualização em lote** das regras de **NF-e** e **NFC-e** para agilizar ajustes massivos.  
 
 **Banco de Dados**  
 - Atualizações nas *views*:  
