@@ -3,6 +3,26 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.6.1328** – *26/09/2025*  
+**Novidades & Melhorias**  
+- 🔐 **Permissões**: preparação para **controle por plano**, abrindo caminho para regras mais granulares.  
+- 🧾 **NF-e**: inclusão de **novos campos de finalidade**.  
+- 🚚 **EasyData Entregas**: **QR Code** atualizado para a **nova versão da API**, garantindo leitura sem falhas.  
+- 🧰 **Mensagens de erro**: correção quando duas mensagens apareciam ao mesmo tempo (botões **OK/Cancelar** voltam a responder) e melhorias no padrão de exibição.  
+- 💼 **Contas a Pagar**:  
+  - ajuste na **baixa parcial** quando não há usuário selecionado ao adicionar o financeiro;  
+  - melhoria no **fluxo de exclusão** quando o título possui **baixa parcial** (comportamento mais coerente).  
+- 👥 **Usuários**: nova aba **Vendas Externas** para configurar parâmetros dos usuários vinculados ao módulo.  
+- 🏛️ **Reforma Tributária (RTC)**: parametrização para **destacar os novos tributos** nas **NF-e/NFC-e**.  
+- 🧾 **NFC-e**: correção da **sobreposição de texto** no campo **Status**.  
+- 🧾 **NCM**: **atualização em lote** das regras da **NF-e** para agilizar ajustes massivos.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_TRIBUTACAO_REFORMA_TRIBUTARIA`  
+  - `VW_FATURAMENTO_ITENS`  
+
+---
 ## **🚀 1.5.1327** – *10/09/2025*  
 **Novidades & Melhorias**  
 - 🛍️ **Pedido Externo**: geração de vendas agora **respeita regras de cálculo condicional**, evitando diferenças nos totais.
