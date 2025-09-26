@@ -3,6 +3,15 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.6.1330** – *26/09/2025*  
+**Novidades & Melhorias**  
+- 🗄️ **Banco de Dados**: correção nas informações das **listas gerais (`CONFIG_LISTA`)**, garantindo dados consistentes nas telas e relatórios.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - *Sem alterações nesta versão.*  
+
+---
 ## **🚀 1.6.1329** – *26/09/2025*  
 **Novidades & Melhorias**  
 - 🗄️ **Banco de Dados**: correção no processo de **atualização/migração**, garantindo execução estável do update em todos os ambientes.
