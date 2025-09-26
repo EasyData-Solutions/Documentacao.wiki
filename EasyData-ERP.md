@@ -12,7 +12,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
   - *Sem alterações nesta versão.*  
 
 ---
-## **🚀 1.6.1331** – *26/09/2025*  
+## **🚀 1.6.1330** – *26/09/2025*  
 - **Release Removida**
 ---
 ## **🚀 1.6.1329** – *26/09/2025*  
