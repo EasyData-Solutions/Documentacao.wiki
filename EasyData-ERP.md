@@ -3,6 +3,20 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.6.1332** – *29/09/2025*  
+**Novidades & Melhorias**  
+- 🛒 **Assistente de Compras**: correção no **filtro de fornecedor**, retornando os resultados corretos.  
+- 🧾 **NF-e / NFC-e**: ajuste na **tag `cMunFGIBS`** para emissão sem inconsistências.  
+- 💵 **Contas a Pagar**: **cotação do dólar em tempo real** disponível diretamente no módulo.  
+- 📦 **Movimento de Estoque – Saída**: **lotes habilitados** para produtos.  
+- 📥 **Movimento de Estoque – Entrada**: **lotes habilitados** para produtos.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CONTAS_PAGAR`  
+  - `QS_ASSISTENTE_COMPRAS`
+
+---
 ## **🚀 1.6.1331** – *26/09/2025*  
 **Novidades & Melhorias**  
 - 🗄️ **Banco de Dados**: correção nas informações das **listas gerais (`CONFIG_LISTA`)**, garantindo dados consistentes nas telas e relatórios.
