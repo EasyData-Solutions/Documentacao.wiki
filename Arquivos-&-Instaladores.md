@@ -37,8 +37,9 @@
 
 | Arquivo                | Descrição                                              | Download |
 |--------------------------|--------------------------------------------------------|----------|
-| 🗄️ **SQL Server 2016**    | Instalação do SQL Server Express 2016                   | [⬇️ Baixar](LINK_SQL2016) |
-
+| 🗄️ **SQL Server 2016**    | Instalação do SQL Server Express para                    | [⬇️ Baixar](https://download.microsoft.com/download/A/C/6/AC6F2802-4CC4-40B2-B333-395A4291EF29/SQLServer2016-SSEI-Eval.exe?culture=en-in&country=in) |
+| 🗄️ **SQL Server 2019**    | Instalação do SQL Server Express 2016                   | [⬇️ Baixar](https://download.microsoft.com/download/4/8/6/486005eb-7aa8-4128-aac0-6569782b37b0/SQL2019-SSEI-Eval.exe) |
+| 🗄️ **Management Studio 20**    | Instalação SQL Server Management Studio 20                   | [⬇️ Baixar](https://download.microsoft.com/download/7519f0ff-997c-4f36-b5aa-9a51d47dd34c/SSMS-Setup-PTB.exe) |
 
 ---
 
