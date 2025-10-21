@@ -3,6 +3,125 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.6.1341** – *10/10/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Pedido**: bloqueio para **alterar cliente** quando a **tabela de preço** é diferente.
+- 🧾 **Orçamento**: bloqueio para **alterar cliente** com **tabela de preço** distinta.
+- ⚙️ **Permissões (Pedido/Orçamento)**: criada **permissão específica** para o **campo “Tabela de Preço”**.
+- 🔄 **Pedido/Orçamento**: criada **função de alteração** da **tabela de preço**.
+- 🔗 **Integração Mercos**: definido **limite de 10 casas decimais**.
+- 🧾 **NF-e — Schemas**: correção no **schema da Carta de Correção**.
+- 🛒 **PDV (TEF)**: correção na chamada do **TEF** para **cartão de crédito e débito**.
+- ✉️ **E-mails**: melhoria na **notificação** da lista de e-mails, **contando apenas os pendentes**. 
+
+---
+## **🚀 1.6.1340** – *09/10/2025*  
+**Novidades & Melhorias**  
+- 🛒 **Compras**: ao **importar XML** usando **cadastrar em lote**, o sistema agora **vincula o código do fornecedor** quando cria o produto.
+- 🧾 **NFC-e**: **corrigido** o **filtro de contingências**.
+- 🧾 **NFC-e**: **criado** filtro para **“inutilizadas”**, facilitando auditoria.  
+- 📎 **Anexos**: **novos campos** adicionados para atender o **EasyData Entregas**.
+- 🧾 **Fiscal**: **correções de schemas** para emissão mais estável.
+- 💵 **Contas a Pagar**: na **baixa parcial**, ao **registrar**, os **campos de preenchimento** são **limpos automaticamente**.
+
+---
+## **🚀 1.6.1339** – *09/10/2025*  
+**Novidades & Melhorias**  
+- ✉️ **E-mails**: criação de **fila de envio em 2º plano** para evitar concorrência; adicionado **bloqueio** para não fechar o sistema enquanto houver envios pendentes.  
+- 🛒 **PDV1**: correção para que **atalhos não funcionem** quando o **caixa estiver fechado**.  
+- 💵 **Contas a Pagar**: **bloqueada a baixa parcial** quando o título é em **dólar** e a **cotação** não foi informada.  
+- 🧾 **NFC-e (RTC)**: atualização dos **tributos da Reforma Tributária** ao **processar contingência**.  
+- 🧾 **NF-e / NFC-e**: preenchimento dos campos **`vItem`** e **`vNF`** **somente** quando houver **regras da RTC** aplicáveis.  
+
+---
+## **🚀 1.6.1338** – *08/10/2025*  
+**Novidades & Melhorias**  
+- 🔐 **Licenças**: correções no **gerenciamento de licenças**. 
+- 🧾 **NFC-e**: ajuste nas **mensagens de rejeição**. 
+- 🧾 **Faturamento**: ao **importar o pedido**, o **vendedor do pedido** passa a ser carregado automaticamente na tela.
+- 🧾 **Faturamento**: ao **inserir o financeiro**, o **vendedor selecionado** é vinculado ao **título gerado**. 
+- 💵 **Contas a Pagar**: melhoria na **visualização dos campos de dólar**. 
+- 👤 **Usuários**: correção para **carregar a senha web** ao abrir o cadastro.  
+- 👤 **Usuários**: correção no **filtro “permitido/negado”** nas permissões. 
+
+**Banco de Dados**  
+Atualizações nas views:  
+- `VW_CONTAS_PAGAR`.
+
+---
+## **🚀 1.6.1337** – *08/10/2025*  
+**Novidades & Melhorias**  
+- 🚚 **CT-e**: correção no **cancelamento** do conhecimento de transporte.
+- 👤 **Usuários**: criado **campo de senha web** com **criptografia específica** para uso em apps via **API Oficial**; correção ao abrir o cadastro quando o **webservice não está configurado**. 
+- 🚚 **Conhecimento de Frete**: ajuste no **número de parcelas**.  
+- 💵 **Contas a Pagar**:  
+  - vínculo da **conciliação** na **baixa parcial** corrigido;  
+  - correção no **cálculo do dólar** em baixas parciais;  
+  - vínculo do **usuário** ao gerar títulos nas telas **NF-e de Entrada, CTe, Mov. de Estoque (Entrada) e Ordem de Fornecimento**.
+- 🧾 **Faturamento**: na **importação de Entrega Futura**, itens passam a **não impactar o estoque gerencial**. 
+- 🧮 **Tributação (Entrada)**: quando a **alíquota personalizada** vem **sem base no XML**, o sistema **calcula a base** de acordo com o tributo.
+- 🔐 **API de Licenças**:  
+  - busca de **informativos** ajustada para a **nova API**;  
+  - **bloqueio de permissões por plano**;  
+  - função para **baixar configs por MAC** na instalação;  
+  - **bloqueio de dispositivo por CNPJ**;  
+  - **exceção** para máquinas com acesso a **todos os CNPJs**.
+- 📷 **EasyData Scan**: alterado o **padrão do QR Code**.
+
+---
+## **🚀 1.6.1336** – *03/10/2025*  
+**Novidades & Melhorias**  
+- 🏷️ **Busca Preço**: ao abrir, o **campo de imagem** não aparece indevidamente.  
+- 💳 **PDV**: integração chama o **TEF** para pagamento **PIX**.  
+- 🧾 **Faturamento**: **aviso** ao tentar emitir **NF fora do prazo**.  
+- 🧾 **Faturamento**: incluído o **CSAT 150** para **autorização de NF-e**.  
+- 👤 **Usuários**: correção na **mensagem de permissões** ao editar e salvar.  
+- 🚚 **Conhecimento de Frete**: adicionado **campo “Forma de pagamento”**.  
+- 📥 **Nota Fiscal de Entrada**: inclusão correta do **plano de contas** no **Contas a Pagar**.  
+- 🧾 **Pedido**: **bloqueio** para evitar **duplicar entrega** ao liberar o pedido.  
+- 📦 **Produtos**: mantida a regra para **não enviar “smartphone”** por padrão.  
+- 🚚 **Conhecimento de Frete**: correções no **vínculo de categorias e subcategorias de despesas**.  
+- 🧮 **NF-e / NFC-e**: correção do **cálculo do `vItem`**.  
+- 💵 **Contas a Pagar**: na **baixa parcial**, quando **dólar zerado**, existe **botão** para **trazer cotação**.  
+- 💵 **Contas a Pagar**: correção no **cálculo do “Valor Corrigido Dólar”** (view).  
+- 🧾 **Ordem de Fornecimento**: ao digitar **produto desativado/inexistente**, exibe **mensagem** informativa.  
+- 🛒 **Compras**: ao criar **novo** com um registro já aberto, a **aba Financeiro** agora **atualiza**.  
+- 🧾 **Orçamento**: ao trocar item com **desconto existente**, mantém o **percentual** e **recalcula** o **R$**.  
+- 🛒 **PDV**: correção no **bloqueio de desconto** ao **selecionar cliente** com desconto aplicado.  
+- 🚚 **Entrega**: ajustes nas **edições de itens** em **entrega parcial**. 
+
+**Banco de Dados**  
+Atualizações nas views:  
+- `VW_CONTAS_PAGAR`. 
+
+
+---
+## **🚀 1.6.1335** – *02/10/2025*  
+**Novidades & Melhorias**  
+- 💵 **Contas a Pagar**: correções quando a **cotação do dólar** vinha **zerada** (na geração e na baixa) e ajuste no **totalizador** da listagem.
+- 💵 **Contas a Pagar**: melhoria na visualização dos **valores em dólar** no detalhe do título.
+- 🛑 **Cancelamento Automático**: agora verifica se **existe entrega parcial** antes de cancelar. 
+- 📦 **Produtos**: correção para **não enviar “smartphone”** por padrão. 
+- 🧾 **Ordem de Fornecimento**: se informar um **produto desativado**, o sistema **limpa o código** em edição.  
+- 🧾 **Contas a Pagar**: inclusão do **plano de contas** ao gerar o título. 
+- 🧾 **Pedido**: ao **cancelar/excluir** o pedido, a **entrega** vinculada é **excluída** corretamente. 
+- 🛒 **PDV**: bloqueio de **desconto** passa a **validar** quando o cliente é alterado após aplicar desconto nos itens. 
+- 📝 **Orçamento**: respeita a configuração para **não permitir itens repetidos**. 
+- 🏷️ **Lotes**: cálculo passa a considerar **movimentos de estoque** (entrada/saída) e permite **criar novos lotes** na **entrada**. 
+- 🗺️ **Cidades**: adicionada **Balneário Rincão – SC**.  
+
+**Banco de Dados**  
+Atualizações nas views:  
+- `VW_PREVENDA_ITENS`  
+- `QS_PREVENDA_LUCRATIVIDADE_GERAL`  
+- `QS_VENDAS_LUCRATIVIDADE_GERAL`  
+- `QS_FATURAMENTO_LUCRATIVIDADE_GERAL`  
+- `QS_FATURAMENTO_LUCRATIVIDADE_GERAL_UNION`  
+- `QS_LOTES_MOV_ESTOQUE_ENTRADA`  
+- `QS_LOTES_MOV_ESTOQUE_SAIDA`  
+- `QS_LOTES_ESTOQUE_UNION`
+
+---
 ## **🚀 1.6.1334** – *01/10/2025*  
 **Novidades & Melhorias**  
 - 🗄️ **Banco de Dados**: correção no processo de **atualização**, garantindo execução estável.  
