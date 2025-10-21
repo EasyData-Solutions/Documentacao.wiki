@@ -1,6 +1,6 @@
 # 🏠 **EasyData – Wiki**
 * [[Home|Home]]  
-* [[Destaques do Mês — Setembro/2025|EasyData-ERP]]  
+* [[Destaques do Mês — Setembro/2025](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-resumo-de-atualiza%C3%A7%C3%B5es-setembro2025)]  
 * [[Changelog]]  
 
 ---
