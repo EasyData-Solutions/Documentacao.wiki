@@ -3,6 +3,53 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.6.1334** – *01/10/2025*  
+**Novidades & Melhorias**  
+- 🗄️ **Banco de Dados**: correção no processo de **atualização**, garantindo execução estável.  
+- 📦 **Produtos**: nova configuração para **não enviar “smartphone” por padrão** no cadastro do produto.  
+- 🧾 **Ordem de Fornecimento**: ao **editar um item**, a **descrição, unidade e valor** são atualizados corretamente.  
+- ✉️ **Pedido Externo**: **correção no envio de e-mail** pela impressão do pedido.  
+- 🖨️ **Tela de Impressão Geral**: **tratamento ao enviar e-mail** quando o relatório **não tem nome definido**.  
+- 🚚 **Romaneio**: possibilidade de **imprimir pedidos em lote**.  
+- 🔎 **Busca Preço**:  
+  - adicionadas tabelas de preço **D, E e F**;  
+  - campo para **imagem do produto**;  
+  - exibição do **valor unitário** de cada tabela com o **desconto máximo do usuário** já aplicado.  
+- 🧾 **Pedido**:  
+  - na **importação do orçamento**, trazer as **informações de metragem** dos produtos;  
+  - na **importação do orçamento**, trazer também a **observação** do orçamento;  
+  - **bloqueada a exclusão/cancelamento** do pedido quando houver **entregas parciais vinculadas**.  
+- 🛒 **PDV**: aplicada corretamente a regra de **bloqueio de desconto** por cliente (PDV1 e PDV2).  
+- 🧾 **Faturamento**:  
+  - **importar mais de um orçamento** para o faturamento;  
+  - **NF-e de entrega** passa a considerar os **descontos** de acordo com a **quantidade parcial** entregue;  
+  - **entrega parcial** não contabiliza **estoque gerencial**;  
+  - correção na **geração de parcelas** quando houver **formas de pagamento diversas com valores diferentes**.  
+- 🧮 **CFOP**: configuração para **definir cálculo de DIFAL**.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_ENTREGA_ITENS`  
+  - `QS_PEDIDO_EXTERNO_PAGAMENTOS_INTEGRADOS_TRANSACOES`  
+  - `QS_PEDIDO_EXTERNO_PAGAMENTOS_INTEGRADOS`  
+  - `VW_PEDIDO_EXTERNO`
+
+---
+## **🚀 1.6.1333** – *30/09/2025*  
+**Novidades & Melhorias**  
+- 🛍️ **Pedido Externo**: nova opção para **bloquear pedidos**, dando mais controle ao fluxo.  
+- 🧾 **Faturamento**: inclusão de **status padrão** para faturamento, padronizando o processo.  
+- 🤝 **Mercos Pay**: integração com a rota de **Pagamentos** do Mercos (pagamento integrado).  
+- 🧍 **Pedido Externo**: criado **status de pagamento integrado** para acompanhar cobranças.  
+- 👤 **Clientes**: **máscara** aplicada no campo **Limite de Crédito** (aba Financeiro) para evitar erros de digitação.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_PEDIDO_EXTERNO`  
+  - `QS_PEDIDO_EXTERNO_PAGAMENTOS_INTEGRADOS`  
+  - `QS_PEDIDO_EXTERNO_PAGAMENTOS_INTEGRADOS_TRANSACOES`
+
+---
 ## **🚀 1.6.1332** – *29/09/2025*  
 **Novidades & Melhorias**  
 - 🛒 **Assistente de Compras**: correção no **filtro de fornecedor**, retornando os resultados corretos.  
