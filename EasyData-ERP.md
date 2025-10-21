@@ -36,7 +36,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 
 ---
 
-# 📅 EasyData ERP — Resumo de Atualizações (Setembro/2025)
+# 📅 Resumo de Atualizações (Setembro/2025)
 
 > Consolidado das melhorias e correções publicadas em **setembro de 2025**.  
 > Para detalhes completos, acesse as notas de cada versão nos links rápidos abaixo.
