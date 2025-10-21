@@ -3,6 +3,79 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1350** – *21/10/2025*  
+**Novidades & Melhorias**  
+- 🔎 **Busca Preço**: correção no **carregamento do estoque de filiais** na consulta. 
+- 🏷️ **Busca Preço**: nova configuração para **exibir ou não o preço unitário final**.
+- 🖼️ **Busca Preço**: adicionadas as funções de **expandir a imagem do produto** e de **copiar o link da imagem** — facilitando conferência e compartilhamento.
+- 🛒 **Assistente de Compras**: **correção no filtro de código**, garantindo resultados precisos. 
+
+**Banco de Dados**  
+Atualizações nas views:  
+- `QS_ASSISTENTE_COMPRAS`.
+
+
+---
+## **🚀 1.7.1349** – *21/10/2025*  
+**Novidades & Melhorias**  
+- 🖨️ **Impressão Não Fiscal**: atualização da **biblioteca de comunicação** com impressoras não fiscais.
+- 🛒 **Assistente de Compras**: busca de histórico passa a **priorizar os dados do pedido**. 
+- 🔐 **Licenças**: correção no **bloqueio de versão liberada**.
+- 🛒 **Assistente de Compras**: **correção no filtro de fornecedor** e inclusão do **filtro “Fornecedor Razão”**.
+- 🧾 **NFC-e**: **correção no campo “Protocolo”** para emissão estável.
+
+**Banco de Dados**  
+Atualizações nas views:  
+- `QS_ASSISTENTE_COMPRAS`  
+- `VW_VENDAS_GERAL`  
+- `VW_VENDAS_EVOLUCAO`  
+- `VW_PREVENDA_GERAL`  
+- `VW_PREVENDA_EVOLUCAO`
+
+---
+## **🚀 1.6.1348** – *16/10/2025*  
+**Novidades & Melhorias**  
+- ✉️ **E-mails**: melhoria no **gerenciamento de memória** do serviço de **lista de e-mails**, tornando o envio mais estável. 
+- 🏷️ **Ajustar Preço**: nova configuração para aplicar o **ajuste** como **desconto** ou **acréscimo**, conforme a sua política comercial.
+
+---
+## **🚀 1.6.1347** – *14/10/2025*  
+**Novidades & Melhorias**  
+- 🧾 **NF-e (BA)**: alteração da **comunicação de assíncrona para síncrona** para o **estado da Bahia**, tornando o retorno da autorização mais direto e previsível.
+
+---
+## **🚀 1.6.1346** – *13/10/2025*  
+**Novidades & Melhorias**  
+- 🧾 **NFC-e**: quando o **FCP** for **zero**, os **campos não são enviados** no **XML**, evitando rejeições por informação indevida.
+
+---
+## **🚀 1.6.1345** – *13/10/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Faturamento**: enviados **novos campos** na tabela de faturamento (estrutura de dados preparada para os próximos recursos de emissão/integração).
+
+---
+## **🚀 1.6.1344** – *13/10/2025*  
+**Novidades & Melhorias**  
+- 🌐 **Área do Cliente**: correção na **função que obriga versão mínima** para o cliente, garantindo compatibilidade e bloqueio adequado quando a versão instalada está abaixo do requerido.
+
+**Banco de Dados**  
+- *Sem alterações nesta versão.*  
+
+---
+## **🚀 1.6.1343** – *10/10/2025*  
+**Novidades & Melhorias**  
+- 📦 **MDe**: **correção do schema** da **Manifestação do Destinatário**, garantindo validação e envio sem rejeições.
+
+---
+## **🚀 1.6.1342** – *10/10/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Relatórios**: criada a função para **editar arquivo de relatório personalizado**.
+- 🧾 **Faturamento**: adicionados os campos **Tipo NF Débito** e **Tipo NF Crédito**.
+- 📦 **MDe**: **correção de schema** da **Manifestação do Destinatário**.
+- 🧾 **Pedido**: **correções** no fluxo de **alteração da tabela de preço**.
+- 🧾 **Orçamento**: **correções** no fluxo de **alteração da tabela de preço**.
+
+---
 ## **🚀 1.6.1341** – *10/10/2025*  
 **Novidades & Melhorias**  
 - 🧾 **Pedido**: bloqueio para **alterar cliente** quando a **tabela de preço** é diferente.
