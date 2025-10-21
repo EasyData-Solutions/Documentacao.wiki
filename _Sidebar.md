@@ -1,14 +1,17 @@
 # 🏠 **EasyData – Wiki**
 * [[Home|Home]]  
-* [[Destaques do Mês — Setembro/2025](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-resumo-de-atualiza%C3%A7%C3%B5es-setembro2025)]  
-* [[Changelog]]  
+* [Destaques do Mês — Setembro/2025](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-resumo-de-atualiza%C3%A7%C3%B5es-setembro2025)
+* [Destaques do Mês — Agosto/2025](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-resumo-de-atualiza%C3%A7%C3%B5es-agosto2025)  
 
 ---
 
 ## 🚀 **Comece aqui**
-* [[Arquivos e instaladores]]  
-* [[EasyData-ERP]]  
-* [[EasyData Scan]]  
+* [[Arquivos e instaladores|Arquivos & Instaladores]]  
+* [[EasyData ERP|EasyData ERP]]  
+* [[Easy Scan|EasyData Scan]]  
+* [[Easy Entregas|EasyData Scan]]  
+* [[Easy Contagem]]  
+* [[Easy Vendas]]  
 * [[FAQ]] / [[Troubleshooting]]  
 * [[Avisos]]  
 
@@ -18,53 +21,10 @@
 * [[Integrações — Visão Geral|Integrações]]  
   * Boletos (CNAB): checklists por banco  
   * PIX (API): requisitos por banco + templates  
-* [[API & Webhooks — EasyData|API-e-Webhooks]]  
-* Links oficiais de API (externos):  
-  * [api.easydata.info](https://api.easydata.info)  
-  * [wiki.api.easydata.info](https://wiki.api.easydata.info)  
-  * [api.files.easydata.info](https://api.files.easydata.info) · [wiki.api.files.easydata.info](https://wiki.api.files.easydata.info)  
-  * [api.licenca.easydata.info](https://api.licenca.easydata.info) · [wiki.api.licenca.easydata.info](https://wiki.api.licenca.easydata.info)  
-
----
-
-## 🧾 **Fiscal**
-* NF-e / NFC-e — campos, cenários e RTC  
-* FCP / FCP ST — cálculo e parametrização  
-* CT-e / MDF-e — emissão e importação  
-* NCM — regras e atualização em lote  
-
----
-
-## 🛠️ **Operação (ERP)**
-* **Pedido / Orçamento**
-  * Calculadora de m² (pedido/orçamento)  
-  * Importação de orçamento → faturamento  
-* **Faturamento**
-  * Entrega Futura / Parcial  
-  * Status padrão e permissões  
-* **Romaneio & Entrega**
-  * Impressão em lote  
-  * Bloqueios (entrega faturada)  
-* **PDV**
-  * Contingência offline  
-  * Bloqueio de desconto por cliente  
-* **Compras & Estoque**
-  * Assistente de Compras (filtros)  
-  * Lotes em Entrada/Saída  
-
----
-
-## 🗄️ **Banco de Dados & Infra**
-* Migrações/updates — estabilidade e boas práticas  
-* *Views* alteradas (amostras por release)  
-* Performance e índices  
-
----
-
-## 👤 **Administração**
-* Licenças & Dispositivos  
-* Permissões por plano / usuários (Vendas Externas)  
-* Parâmetros globais  
+* [[API & Webhooks — EasyData|API & Webhooks]]   
+  * API Oficial  
+  * API Documentos  
+  * API Licenças  
 
 ---
 
