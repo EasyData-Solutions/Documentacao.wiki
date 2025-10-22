@@ -1,4 +1,4 @@
-# 🏷️ EasyData — Versões Principais (Major Versions)
+# 🏷️ Versões Principais (Major Versions)
 
 > Visão geral das **mudanças estruturais** por versão principal.  
 > Para detalhes por versão menor/patch, consulte a página **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es---changelog)** ou a Wiki de releases.
