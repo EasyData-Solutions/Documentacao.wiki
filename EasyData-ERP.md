@@ -105,6 +105,24 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1353** – *22/10/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Pedido**: correção na **exclusão de pedido** quando **não há cliente informado**.  
+- 🔐 **Login**: mensagem ajustada para o caso de **sem conexão com o banco de dados**.  
+- 🚚 **Romaneio**: correção na **emissão de notas** para informar corretamente o **peso bruto**.  
+- 🧾 **NFC-e**: correção na **impressão em impressora não fiscal** quando existe **desconto** no documento.
+
+---
+## **🚀 1.7.1352** – *22/10/2025*  
+**Novidades & Melhorias**  
+- 🚚 **MDFe**: **correção na impressão** do Manifesto Eletrônico de Documentos Fiscais, garantindo emissão e conferência sem falhas.
+
+---
+## **🚀 1.7.1351** – *21/10/2025*  
+**Novidades & Melhorias**  
+- 🧱 **Runtime**: atualização da plataforma para **.NET 9.0**, trazendo ganhos de performance, segurança e compatibilidade para os módulos do sistema.
+
+---
 ## **🚀 1.7.1350** – *21/10/2025*  
 **Novidades & Melhorias**  
 - 🔎 **Busca Preço**: correção no **carregamento do estoque de filiais** na consulta. 
