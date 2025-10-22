@@ -105,6 +105,18 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1354** – *22/10/2025*  
+**Novidades & Melhorias**  
+- 🚚 **CT-e**: correção para que, ao **adicionar NF-e manualmente**, o documento **seja levado ao XML** do CT-e. 
+- 🔁 **Transferência entre Filiais**: ajuste na **listagem** para **impedir geração incompleta** das transferências.
+- 🧮 **Comissão**: criado **módulo de permissão** dedicado.
+- ✉️ **E-mail**: **removido o timer** que atualizava o **status dos e-mails** no cabeçalho do sistema (**teste de desempenho**).
+
+**Banco de Dados**  
+- Atualizações nas views:  
+  - `QS_MOV_ESTOQUE_SAIDA_INTEGRACAO`.
+
+---
 ## **🚀 1.7.1353** – *22/10/2025*  
 **Novidades & Melhorias**  
 - 🧾 **Pedido**: correção na **exclusão de pedido** quando **não há cliente informado**.  
