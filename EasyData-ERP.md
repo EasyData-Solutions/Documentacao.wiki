@@ -1,4 +1,106 @@
-# 📢 Novidades das Últimas Versões
+# 🏷️ EasyData — Versões Principais (Major Versions)
+
+> Visão geral das **mudanças estruturais** por versão principal.  
+> Para detalhes por versão menor/patch, consulte a página **Changelog** ou a Wiki de releases.
+
+---
+
+## 🟩 1.7 — Plataforma & Dispositivos
+**O que mudou**
+- 🔌 **Impressoras Não Fiscais**: troca/atualização da **biblioteca de comunicação**.
+- 🧱 **Runtime**: atualização de plataforma para **.NET 9.0**.
+
+**Impacto**
+- Mais **estabilidade** e **compatibilidade** na impressão não fiscal.  
+- Ganho de **performance** e recursos do .NET 9.
+
+**Ações recomendadas**
+- Atualizar **drivers**/firmware das impressoras quando aplicável.  
+- Validar perfis de impressão em ambientes **PDV** e **retaguarda**.
+
+---
+
+## 🟨 1.6 — Tributação & Assinaturas
+**O que mudou**
+- 🏛️ **Reforma Tributária do Consumo**: ajustes de regras e campos fiscais.
+- 🧑‍💼 **Planos/Módulos por Cliente**: controle por **plano contratado**.
+
+**Impacto**
+- Base fiscal preparada para novas exigências legais.  
+- **Permissões** e recursos passam a respeitar o **plano** do cliente.
+
+**Ações recomendadas**
+- Revisar **parametrizações fiscais** (RTC/FCP/CFOP) e validar cenários-chave.  
+- Conferir **perfis de acesso** e módulos habilitados por **plano**.
+
+---
+
+## 🟦 1.5 — Nova Identidade Visual
+**O que mudou**
+- 🎨 **Design do Sistema**: adoção de um **novo padrão visual** (telas e componentes).
+
+**Impacto**
+- Experiência mais **limpa** e **consistente**; melhorias de usabilidade.
+
+**Ações recomendadas**
+- Verificar **trechos customizados** (relatórios, impressões) para aderência ao novo padrão.
+
+---
+
+## 🟪 1.4 — Varejo & Documentos Fiscais
+**O que mudou**
+- 🛒 **PDV 2**: introdução de um **novo modelo de PDV**.
+- 🧾 **CFe**: suporte ao **Cupom Fiscal eletrônico**.
+
+**Impacto**
+- Operação de frente de loja mais **ágil** e **robusta**; cobertura fiscal ampliada.
+
+**Ações recomendadas**
+- Homologar **impressoras fiscais** e validar rotinas do **PDV2**.
+
+---
+
+## 🟧 1.3 — Logística & Transporte
+**O que mudou**
+- 🚚 **CT-e**: criação do **Conhecimento de Transporte eletrônico**.
+
+**Impacto**
+- Emissão/gestão de **documentos de transporte** integrada ao ERP.
+
+**Ações recomendadas**
+- Parametrizar **transportadoras**, CFOP e **regras de frete**.
+
+---
+
+## 🟫 1.2 — Relatórios Sob Medida
+**O que mudou**
+- 📑 **Relatórios Personalizados**: novo **modelo** para composições sob demanda.
+
+**Impacto**
+- Mais **flexibilidade** em relatórios e impressões.
+
+**Ações recomendadas**
+- Mapear relatórios críticos e migrar para o **modelo personalizado**.
+
+---
+
+## 🟥 1.1 — Base Tecnológica
+**O que mudou**
+- 🧱 **Runtime**: atualização para **.NET 7.0**.
+
+**Impacto**
+- Melhora de **performance** e **segurança** de base.
+
+**Ações recomendadas**
+- Garantir compatibilidade de **plugins** e **extensões**.
+
+---
+
+## 📌 Notas
+- **Compatibilidade**: versões principais podem exigir **validação** de integrações (API, impressoras, TEF, drivers).  
+- **Releases menores/patches**: consulte o **Changelog** para correções e incrementos contínuos.
+
+# 📢 Novidades das Últimas Versões - Changelog
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyData**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
