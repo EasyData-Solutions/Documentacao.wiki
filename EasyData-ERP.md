@@ -1,7 +1,7 @@
 # 🏷️ EasyData — Versões Principais (Major Versions)
 
 > Visão geral das **mudanças estruturais** por versão principal.  
-> Para detalhes por versão menor/patch, consulte a página **Changelog** ou a Wiki de releases.
+> Para detalhes por versão menor/patch, consulte a página **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es---changelog)** ou a Wiki de releases.
 
 ---
 
@@ -98,7 +98,7 @@
 
 ## 📌 Notas
 - **Compatibilidade**: versões principais podem exigir **validação** de integrações (API, impressoras, TEF, drivers).  
-- **Releases menores/patches**: consulte o **Changelog** para correções e incrementos contínuos.
+- **Releases menores/patches**: consulte o **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es---changelog)** para correções e incrementos contínuos.
 
 # 📢 Novidades das Últimas Versões - Changelog
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyData**.  
