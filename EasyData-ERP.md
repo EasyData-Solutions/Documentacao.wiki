@@ -105,6 +105,31 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1356** – *23/10/2025*  
+**Novidades & Melhorias**  
+- 🏷️ **Formação de Preço**: correção na **mensagem de confirmação ao salvar**, evitando ambiguidades no fluxo. 
+- 📝 **Orçamento**: ajuste na **view de itens** para exibir os dados corretamente.
+
+**Banco de Dados**  
+Atualizações nas views:  
+- `VW_ORCAMENTOS_ITENS`.
+
+---
+## **🚀 1.7.1355** – *23/10/2025*  
+**Novidades & Melhorias**  
+- 🏷️ **Busca Preço**: correção no **carregamento do estoque** do **primeiro produto** selecionado ao aplicar filtro.
+- 💰 **Formação de Preço**: ao alterar dados, a **mensagem de confirmação** passa a aparecer **acima da tela** corretamente.
+- 📦 **Contagem de Estoque**: ao **digitar a quantidade** do item na listagem e **salvar sem tabular**, o valor agora **fica registrado**.
+- 📝 **Orçamento**: criada **função de informação adicional** nos itens.
+- 🔄 **Pedido**: na **importação do orçamento**, trazer as **informações adicionais** dos itens.
+- 🛒 **PDV**: **bloqueio de desconto** ao **finalizar a venda** quando já houver **pagamento adicionado**.
+- 🧾 **Extrato Bancário**: criada **função para excluir registros**.
+
+**Banco de Dados**  
+Atualizações nas *views*:  
+- `VW_ORCAMENTOS_ITENS`.
+
+---
 ## **🚀 1.7.1354** – *22/10/2025*  
 **Novidades & Melhorias**  
 - 🚚 **CT-e**: correção para que, ao **adicionar NF-e manualmente**, o documento **seja levado ao XML** do CT-e. 
