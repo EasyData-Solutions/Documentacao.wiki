@@ -105,6 +105,29 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1357** – *27/10/2025*  
+**Novidades & Melhorias**  
+- 🏷️ **Conferência**: correção no **arquivo de etiqueta** para **impressão de pedido/bonificação**. 
+- 🗃️ **Banco de Dados**: adicionada a coluna **Total Unitário**. 
+- 🧾 **Faturamento (NF-e)**: **ordenação por vencimento** na listagem de **duplicatas**.
+- 📑 **Relatórios**: impressão corrigida em relatórios com dependência de **Windows.Forms**.
+- 🧾 **Extrato Bancário**: ajuste no **texto de exclusão** de selecionados (mensagem mais clara).
+- 🧩 **Planos & Módulos**: criado **vínculo no banco de dados do cliente** (base para controle por plano). 
+- 📋 **Listagens**: ajuste no **copiar** para resolver erro ao colar no **Excel**.
+- 🔎 **Pesquisa Avançada**: **tela ampliada** para melhor visualização.
+- 🧾 **NFC-e**: correção na **consulta** quando a NFC-e **não possui dados de IBS/CBS**.
+- 🗂️ **Scripts**: **separação do script de NCM** (organização/manutenção).  
+- 🧾 **Faturamento**: ao **importar Orçamento**, trazer **Informação Adicional do produto** conforme a **configuração**.
+- 🏷️ **Conferência (Saída)**: correção da **conferência rápida** para **exibir os volumes** na etiqueta.
+- 🔐 **Licença**: correção ao **registrar pela tela de login** digitando o **CNPJ**.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `QS_PREVENDA_GERAL_NAO_CANCELADOS`  
+  - `QS_CONFERENCIA`  
+  - `VW_MOV_ESTOQUE_SAIDA`
+
+---
 ## **🚀 1.7.1356** – *23/10/2025*  
 **Novidades & Melhorias**  
 - 🏷️ **Formação de Preço**: correção na **mensagem de confirmação ao salvar**, evitando ambiguidades no fluxo. 
