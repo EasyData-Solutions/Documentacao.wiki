@@ -105,6 +105,30 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1358** – *29/10/2025*  
+**Novidades & Melhorias**  
+- 🔐 **Login**: correção na **obrigação de versão** ao autenticar.
+- 🏷️ **Desconto**: ao aplicar **desconto pelo valor total**, o sistema **desconsidera descontos/acréscimos existentes** (tela de desconto corrigida).
+- 🔗 **Integração Mercos**: criado **campo para limitar casas decimais** no envio via **API**.
+- 🔐 **Permissões/Planos**: envio da **view de controle** de **módulos** e **planos** (base para governança por plano).
+- 🧭 **Módulos**: **organização** dos **botões do menu** por módulo (navegação mais intuitiva).
+- 🧮 **Funções SQL (Auditoria)**: criada **função** para **criar/excluir triggers de auditoria** do SQL.
+- 💲 **Preço de Produtos**: quando a **tabela de preço** estiver **0**, o sistema **retorna preço 0** (padronização).
+- 🧾 **Pedido/PDV1/PDV2**: **bloqueio** para **importar orçamento** já **vinculado** a um pedido/venda.
+- 🧾 **Orçamento**: criada **função de importar orçamento** (fluxo mais direto).
+- 🚚 **CT-e**:  
+  - criado **filtro de “não autorizados”**;
+  - correção ao **editar financeiro** alterando **data de vencimento**;
+  - correção ao **processar CT-e em lote** (não travar fechamento do carregamento).
+- 🧾 **Faturamento / Pedido**: correção ao **editar financeiro** alterando **data de vencimento**; validação quando **condição/forma de pagamento** não estiver liberada para o cliente.
+- 🔔 **Logs**: criada **função de logs para Telegram** no processo de **atualização do banco**.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_USUARIO_PERMISSOES`  
+  - `VW_ORCAMENTOS`
+
+---
 ## **🚀 1.7.1357** – *27/10/2025*  
 **Novidades & Melhorias**  
 - 🏷️ **Conferência**: correção no **arquivo de etiqueta** para **impressão de pedido/bonificação**. 
