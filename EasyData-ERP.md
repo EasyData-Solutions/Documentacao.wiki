@@ -105,6 +105,15 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1359** – *30/10/2025*  
+**Novidades & Melhorias**  
+- 🔐 **Licenças**: mudança na **API de licença**.
+- 🔔 **Logs**: melhoria no **envio de logs**.
+- 🛒 **PDV1**: ao substituir itens, as alterações **não são replicadas** para o **pedido**.
+- 🛒 **PDV2**: ao substituir itens, as alterações **não são replicadas** para o **pedido**.
+- 🔔 **Logs**: inclusão do **PDV1** nas **mensagens de logs**.
+
+---
 ## **🚀 1.7.1358** – *29/10/2025*  
 **Novidades & Melhorias**  
 - 🔐 **Login**: correção na **obrigação de versão** ao autenticar.
