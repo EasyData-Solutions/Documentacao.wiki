@@ -10,8 +10,8 @@
 ### 💻 Suporte Remoto
 | Arquivo                | Descrição                                              | Download |
 |--------------------------|--------------------------------------------------------|----------|
-| 💻 **EasyData Suporte (Client)** | Instalador do suporte remoto acesso resumido           | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_client.exe) |
-| 🖥️ **EasyData Suporte (Admin)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://github.com/EasyData-Solutions/Documentacao/blob/main/Arquivos%20e%20Instaladores/easydatasuporte_admin.exe) |
+| 💻 **EasyData Suporte (Client)** | Instalador do suporte remoto acesso resumido           | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte_client.exe) |
+| 🖥️ **EasyData Suporte (Admin)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte_admin.exe) |
 
 
 ### 💻 TEF
