@@ -1,3 +1,70 @@
+# 📅 Resumo de Atualizações (Outubro/2025)
+
+> Destaques do mês para usuários finais — o que muda na sua rotina e por quê.
+
+---
+
+## 🚀 Principais destaques
+
+- **Plataforma atualizada para .NET 9.0**: mais desempenho e segurança em todo o sistema. 
+- **Impressão Não Fiscal**: biblioteca de comunicação atualizada — emissão mais estável.
+- **Busca de Preços turbinada**: configuração para exibir preço unitário final, ampliar imagem e copiar link, além de ajuste no estoque por filial. 
+- **MDFe & CT-e**: impressão do MDFe corrigida; CT-e ganhou filtro de “não autorizados” e correções em processamento em lote e financeiro. 
+- **Pedidos/PDV**: bloqueios que evitam erros (importar orçamento já vinculado, desconto com pagamento já adicionado, substituição de itens no PDV não altera o pedido).
+- **Logs & Governança**: modelo de logs reestruturado, envio para Telegram no update do banco, inclusão do PDV1 nos logs.
+- **Planos & Módulos**: base para controle por assinatura, organização do menu por módulos e ajuste de mensagens de permissão.
+
+---
+
+## 🧾 Experiência de venda
+
+- **Desconto total**: ao aplicar desconto pelo valor total, o sistema desconsidera descontos/acréscimos prévios.
+- **PDV**: bloqueio de desconto ao finalizar com pagamento já lançado; no PDV1/PDV2, substituir itens não replica mais no pedido. 
+- **Importação de Orçamento**: impedida quando já está vinculado a venda/pedido.
+
+---
+
+## 📦 Compras, Estoque e Conferência
+
+- **Assistente de Compras**: filtro de código corrigido; histórico prioriza dados do pedido.  
+- **Contagem de Estoque**: digitar quantidade e salvar sem tabular agora registra corretamente. 
+- **Conferência**: etiqueta de pedido/bonificação corrigida; conferência rápida exibe volumes.
+
+---
+
+## 🚚 Fiscal (NF-e/NFC-e/MDFe/CT-e)
+
+- **MDFe**: impressão corrigida.
+- **CT-e**: filtro “não autorizados”, correções em processamento em lote e edição financeira.
+- **NFC-e**: impressão em impressora não fiscal corrigida em casos de desconto; campo “Protocolo” ajustado.
+
+---
+
+## 🔐 Acesso, Licenças e Logs
+
+- **Runtime .NET 9.0** (base técnica).
+- **Licenças**: mudança na API e correções de bloqueio de versão liberada.
+- **Logs**: reestruturação do modelo, melhorias de mensagens e envio para Telegram no update de banco.
+
+---
+
+## 🗄️ Banco de Dados (amostras)
+
+- **Views atualizadas** durante o mês: `QS_ASSISTENTE_COMPRAS`, `VW_ORCAMENTOS`, `VW_USUARIO_PERMISSOES`, `VW_ORCAMENTOS_ITENS`, `QS_PREVENDA_GERAL_NAO_CANCELADOS`, `QS_CONFERENCIA`, `VW_MOV_ESTOQUE_SAIDA`. Consulte cada release para a lista completa.
+
+---
+
+## ✅ O que conferir com a sua equipe
+
+- **Vendas/PDV**: novo comportamento de desconto total e bloqueios de fluxo.
+- **Fiscal**: rotinas de MDFe/CT-e/NFC-e após as correções. 
+- **Governança**: planos/módulos e permissões exibidas no menu.
+
+> Fonte: página “EasyData ERP - Changelogs - 2025.10” (Wiki). Para ver cada release do mês com todos os detalhes, acesse a página original.
+
+
+---
+
 ## **🚀 1.7.1361** – *31/10/2025*  
 **Novidades & Melhorias**  
 - 🔑 **Ativação**: correção no **processo de ativação inicial** do sistema.  
