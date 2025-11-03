@@ -105,6 +105,34 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1362** – *03/11/2025*  
+**Novidades & Melhorias**  
+- 🏭 **Ordem de Produção**: melhoria no **processo de carregamento** para a **finalização da ordem** (fluxo mais estável).
+- 🧾 **Pedido**: **correção** no **carregamento do campo Condição de Pagamento**.
+
+---
+## **🚀 1.7.1361** – *31/10/2025*  
+**Novidades & Melhorias**  
+- 🔑 **Ativação**: correção no **processo de ativação inicial** do sistema.  
+- 🔐 **Permissões**: menu volta a **exibir o botão** correto quando o usuário **não possui** determinada permissão.  
+- 📏 **Unidades**: campo passa a **aceitar mais de 3 caracteres**.  
+- 🗃️ **Banco de Dados (CONFIG_LISTA)**: melhoria no **insert** para maior estabilidade dos cadastros.  
+- 💸 **Descontos**: correção ao **digitar valor total** diretamente na **tela de desconto**.  
+- 🧾 **Produtos**: **bloqueio** para inserir **código de barras de quantidade** antes de **salvar o produto**.  
+- 🧾 **Pedido**:  
+  - **bloqueio de exclusão** quando houver **itens importados para NFC-e**;  
+  - ao **adicionar financeiro**, mantém a **condição de pagamento selecionada**;  
+  - correção que evitava **retornar** para a condição anterior ao **inserir financeiro**;  
+  - **bloqueio** de **alteração da tabela de preço** quando houver **produto sem preço** na tabela escolhida.
+
+---
+## **🚀 1.7.1360** – *30/10/2025*  
+**Novidades & Melhorias**  
+- 🧩 **Módulos & Planos**: ajustes na configuração de **módulos** e **planos** para aprimorar o controle por assinatura.
+- 🔔 **Logs**: melhoria na **mensagem de log** para deixar o monitoramento mais claro.
+- 🧰 **Menu / SQL (Funções)**: as funções **Recalcular Estoque** e **Recalcular Regras de Cálculo** foram **movidas** para a **aba Funções** na tela de **SQL**, organizando melhor as ações administrativas.  
+
+---
 ## **🚀 1.7.1359** – *30/10/2025*  
 **Novidades & Melhorias**  
 - 🔐 **Licenças**: mudança na **API de licença**.
