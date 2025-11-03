@@ -1,0 +1,233 @@
+## **🚀 1.5.1317** – *30/08/2025*  
+**Novidades & Melhorias**  
+- 🚚 **Entrega**: ao **excluir a entrega**, o **pedido é liberado** novamente para uma **nova entrega**.  
+- 🧾 **Faturamento**: **correção na importação de entregas**, evitando falhas e pendências no fluxo.  
+- 📦 **Romaneio**: **correção na geração das notas de entrega**, garantindo emissão consistente.  
+
+---
+## **🚀 1.5.1316** – *29/08/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Faturamento**: correção na importação de **Entrega Futura** e **Entrega**, garantindo o fluxo correto.  
+- 🧾 **Faturamento**: ao **cancelar** um documento, os **registros de entrega** são liberados corretamente.  
+- 🧾 **Faturamento**: ao **inutilizar** um documento, os **registros de entrega** são liberados corretamente.  
+- 💳 **Contas a Receber**: bloqueio para **renegociação** quando o **título já está baixado**, evitando inconsistências.  
+- 📦 **Contagem**: produtos **desativados** não aparecem mais na **importação de produtos**, mantendo a listagem limpa.  
+- 🧾 **Pedido**: a **Calculadora de M²** agora **reinicia o cálculo** a cada item (não continua o histórico anterior).  
+- 🧾 **Pedido**: ao **adicionar produto pelo código**, a **Calculadora de M²** é acionada automaticamente quando configurado.  
+
+---
+## **🚀 1.5.1315** – *29/08/2025*  
+**Novidades & Melhorias**  
+- 💳 **Contas a Receber**: títulos **baixados ficam bloqueados** para não entrarem em renegociação.  
+- 🔐 **Login**: a **versão do sistema** é exibida mesmo **sem conexão** com o banco.  
+- 📦 **Contagem de Estoque**: correção na **exclusão de itens**.  
+- 👤 **Clientes**: envio da permissão **“Bloquear Edição do cliente”**.  
+- 🛡️ **Permissões**: envio do **alias** das permissões para entendimento mais claro.  
+- 🧾 **Pedido**: verificação quando houver **romaneio vinculado**; novas **mensagens de liberação** mais objetivas; inclusão da **calculadora de M²**.  
+- 🚛 **CT-e**: correção na emissão com **CST 60**.  
+- 🚚 **Romaneio**:  
+  - ajuste nos **totalizadores de entrega** que apareciam zerados;  
+  - correção para **geração das NFs de entrega**;  
+  - **impressão** das entregas **em lote**;  
+  - impressão do **romaneio simplificado/detalhado** com informações de entrega.  
+- 🧾 **Faturamento**: melhora na visualização dos **status** (Cancelada, Denegada, Inutilizada, Devolvida).  
+- 🧾 **NFC-e**: melhora na visualização dos **status** (Cancelada, Inutilizada).  
+- 🚚 **MDF-e**: melhora na visualização dos **status** (Cancelado, Encerrado).  
+- 🛍️ **Produtos**: **filtro** para exibir **itens promocionais** na tela de produtos.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `QS_LISTAGEM_UNION`  
+  - `VW_ROMANEIO_ENTREGA_DATAS_ITENS`  
+  - `VW_ENTREGA_SALDO`  
+  - `VW_ENTREGA_ENTREGUE`  
+  - `VW_ENTREGA_PEDIDO`  
+  - `VW_PREVENDA_ITENS`  
+
+
+---
+## **🚀 1.5.1314** – *25/08/2025*  
+**Novidades & Melhorias**  
+- 🚚 **MDF-e**: correção na importação de **romaneio** para MDF-e quando há **Movimento de Estoque**, garantindo um fluxo consistente na expedição. 
+
+---
+## **🚀 1.5.1313** – *25/08/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Pedido**: a **observação do cliente** agora aparece diretamente na tela do pedido — mais contexto na hora de atender.  
+- 💳 **Crédito do Cliente**: mensagens de erro revisadas para comunicações mais claras e sem ruído.  
+- 📂 **Conhecimento de Frete (CT-e)**: nova ação **Abrir XML**, facilitando a conferência rápida do arquivo.  
+- 🚚 **MDF-e**: correção na importação de **romaneio** quando há **Movimento de Estoque**, garantindo consistência do fluxo.  
+- 📦 **Romaneio**: **totalizadores** de movimento de estoque ajustados para refletirem os valores corretos.  
+
+---
+## **🚀 1.5.1312** – *25/08/2025*  
+**Novidades & Melhorias**  
+- 🚛 **CT-e**: bloqueio para **impedir reimportar XML** já importado — evita duplicidades no histórico.  
+- 📂 **CT-e**: nova função **Abrir XML** para inspeção rápida do arquivo.  
+- 🚚 **MDF-e**: correção na importação de **CT-e** quando as cidades de **carregamento/descarregamento** vinham **invertidas**.  
+- 🔄 **MDF-e**: melhorias gerais na **importação de CT-e**, tornando o processo mais estável e consistente.  
+- 📂 **MDF-e**: nova função **Abrir XML** para visualizar o conteúdo importado.  
+
+---
+## **🚀 1.5.1311** – *23/08/2025*  
+**Novidades & Melhorias**  
+- 🚛 **CT-e**: correção no **campo de valor do ICMS**, garantindo exibição/cálculo fiel nos conhecimentos de transporte.
+
+---
+## **🚀 1.5.1310** – *22/08/2025*  
+**Novidades & Melhorias**  
+- 💳 **Crédito do Cliente**: melhoria no fluxo de **exclusão de crédito**, tornando a operação mais segura e previsível.
+- 🛒 **Compras**: correção na verificação de **títulos de Contas a Pagar baixados**, evitando operações inconsistentes.
+- 🚚 **Entrega**: reforçado o **bloqueio de edição** quando já existe **NF emitida**, preservando a integridade fiscal.
+- ✅ **Conferência de Pedido**: **reestruturação da “conferência rápida”**, deixando o processo mais direto e confiável.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `QS_COMISSAO_DEVOLUCAO`
+  - `QS_CONFERENCIA` 
+
+---
+## **🚀 1.5.1309** – *21/08/2025*  
+**Novidades & Melhorias**  
+- 🧰 **Funções SQL**: adicionada função para criar usuários SQL.  
+- 🔎 **Busca Preço**: correção na listagem de estoque no Busca Preço.  
+- 📋 **Ficha de Estoque**: correção na listagem de **Entradas Filiais**.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_FICHA_INTEGRACAO_ENVIADAS`  
+  - `VW_ESTOQUE_LOCAIS_GERENCIAR`  
+  - `VW_MDF_CTE_LISTA`  
+  - `VW_FATURAMENTO_GERAL_CALC`  
+  - `VW_FATURAMENTO_GERAL`  
+  - `VW_MDF_FATURAMENTO_GERENCIAR`  
+
+---
+## **🚀 1.5.1308** – *20/08/2025*  
+**Novidades & Melhorias**  
+- 📦 **Contagem de Estoque**: adicionada função de **importar produtos**, acelerando o início das contagens.  
+- ✏️ **Contagem de Estoque**: agora é possível **editar a quantidade** diretamente na listagem de itens.  
+- 🛒 **Compras**: bloqueio para **excluir título de Contas a Pagar baixado**, evitando perdas de histórico financeiro.  
+- 💳 **Faturamento (Pagamento Integrado)**: **agrupa parcelas vinculadas**, simplificando a baixa e a conferência.  
+- 🧩 **Faturamento (Pagamento Integrado)**: chamada ao **TEF DLL** ajustada para maior estabilidade.  
+- 🚚 **Entrega**: bloqueio de **edição em entrega já faturada**, garantindo integridade fiscal.  
+- 🧾 **NCM**: novo **filtro** para visualizar **NCMs vinculados ou não vinculados**, facilitando conferências.  
+- 💰 **Contas a Receber**: bloqueio para **excluir registros com remessa já enviada**.  
+- 🛍️ **PDV**: nova **configuração** para **impedir importar pedido com entrega liberada**.  
+- 💼 **Faturamento**: **configuração** para **impedir importar pedido com entrega liberada**, mantendo o fluxo sob controle.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_NCM_DESCRICAO_NFE`  
+  - `VW_NCM_DESCRICAO`  
+  - `VW_PEDIDO_EXTERNO`  
+  - `VW_FAT_IMPORT_LISTA_PREVENDA`  
+
+--- 
+## **🚀 1.5.1306** – *19/08/2025*  
+**Novidades & Melhorias**
+- 🚚 **Romaneio**: nova aba para incluir **entregas** direto no romaneio, agilizando a expedição.  
+- 📦 **Entrega**: novo status **Faturado** e correções nos status **Iniciado** e **Finalizado** para refletir o progresso real.  
+- 💳 **Crédito do Cliente**: fluxo de **devolução de crédito** reestruturado — mais simples e confiável.  
+- 🧾 **Pedido**: ao importar um **Orçamento**, a **condição de pagamento** passa a constar na observação.  
+- 👤 **Cliente**: correção no carregamento do campo **Atividade**.  
+- 🛒 **Compras**: correção para carregar o **fornecedor** ao abrir a tela.  
+- 🛍️ **Pedido Externo**: correção na marcação de **produto em promoção** quando estiver dentro do período promocional.  
+
+**Banco de Dados**  
+- Atualizações nas *views*: 
+  - `VW_ROMANEIO_ENTREGA_DATAS_ITENS`  
+  - `VW_ROMANEIO_LISTA_ENTREGA_DATAS`  
+  - `VW_ENTREGA`
+
+---
+## **🚀 1.5.1305** – *15/08/2025*  
+**Novidades & Melhorias**
+- 🛒 **Pedido Externo**: correção no registro de custos nos itens, garantindo margens mais precisas e relatórios confiáveis.  
+- 💼 **Faturamento**: possibilidade de **importar pedidos de Entrega Futura**, facilitando o faturamento de negociações programadas.  
+- 📦 **Faturamento**: opção de **importar Entrega Parcial**, permitindo faturar apenas o que já foi entregue e manter controle do saldo pendente.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_FAT_IMPORT_LISTA_ENTREGA_FUTURA`  
+  - `VW_FAT_IMPORT_LISTA_ENTREGA`  
+  - `VW_ENTREGA_ITENS`  
+  - `VW_PREVENDA_GERENCIAR`  
+  - `VW_FATURAMENTO_IMPORT_PREVENDA`  
+
+---
+## **🚀 1.5.1304** – *15/08/2025*  
+**Novidades & Melhorias** 
+- 🔄 Integração Mercos: agora ficou mais limpa — o campo “Exibir B2B” foi removido da integração de produtos.
+
+---
+## **🚀 1.5.1303** – *15/08/2025*  
+**Novidades & Melhorias** 
+- 📊 **Banco de Dados**: *views* otimizadas para mais velocidade e precisão.  
+- 🏦 Novo layout para importação de extratos OFX do **Banco do Nordeste**.  
+- 🛠️ Importação de OFX da **Caixa Econômica Federal** corrigida.  
+- 💰 No **Contas a Pagar**, se o valor pago for maior que o título, escolha aplicar como **acréscimo** ou **multa**.  
+- 🔗 Ajuste na integração de boletos Sicredi (cálculo do Nosso Número).  
+- 🌐 Área do Cliente corrigida para acesso sem falhas.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_PREVENDA_GERENCIAR`  
+
+---
+## **🚀 1.5.1302** – *14/08/2025*  
+**Novidades & Melhorias**
+- 🔄 Integração Mercos: tratamento para segmentos não cadastrados.  
+- 🛒 Orçamento: preço recalculado automaticamente ao alterar produto.  
+- 🔍 Pesquisa Avançada: agora é possível **salvar filtros** no Romaneio.  
+- 🚚 Filtros de veículos ajustados.  
+- 📏 Mais precisão: `VENDAS_ITENS` com 4 casas decimais na quantidade.  
+- 🛡️ Aviso de duplicidade de CNPJ/CPF de fornecedores corrigido.  
+- 🌐 API de Licença sem duplicar clientes.  
+- 🚛 MDF-e: novos campos para transportadoras e schemas atualizados.  
+- 📦 Pedido Externo sincronizando mais dados com o Mercos.  
+- 💳 Remessa bancária corrigida para alteração de vencimento.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CONTAS_RECEBER_EVOLUCAO`  
+  - `VW_ROMANEIO_MOV_ITENS`  
+  - `VW_MDF_FATURAMENTO_GERENCIAR`
+
+---
+## **🚀 1.5.1301** – *31/07/2025*  
+**Novidades & Melhorias**
+- 🏦 Integração Sicredi ajustada para alterações de títulos.  
+- 📊 **Gerente Financeiro**: novo relatório de **demonstrativo financeiro**.  
+- ⚖️ Pedido e Pedido Externo: *tooltip* no total de peso com **preço médio por KG**.  
+- 📋 Pedido Externo:  
+  - Função de cancelar/ocultar corrigida.  
+  - Zoom na observação para facilitar leitura.  
+  - Geração de vendas considerando operação do cliente.  
+- 🔄 Transferências entre filiais corrigidas.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CONTAS_RECEBER_EVOLUCAO`  
+  - `VW_CONTAS_PAGAR_EVOLUCAO`.
+
+---
+## **🚀 1.5.1300** – *28/07/2025*  
+**Novidades & Melhorias**
+- 💲 Desconto como preço final ativado por padrão para clientes que já usam essa regra.  
+- 📦 Pedido Externo calcula **ICMS desonerado** automaticamente.  
+- 🛒 PDV corrige desconto ao importar múltiplos pedidos.  
+- 🔄 Devolução: entrega vinculada criada automaticamente quando necessário.  
+
+---
+## **🚀 1.5.1299** – *24/07/2025*  
+**Novidades & Melhorias**
+- 💲 Configuração separada para aplicar desconto como preço final no faturamento.  
+- 📦 Opção para ignorar informações adicionais de produtos na importação.  
+- ✏️ Atualização em lote de dados adicionais no Pedido.  
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_CAIXA`
+
+---
