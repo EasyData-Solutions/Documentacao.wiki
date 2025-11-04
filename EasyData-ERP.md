@@ -3,6 +3,27 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.7.1364** – *04/11/2025*  
+**Novidades & Melhorias**  
+- 🧾 **Faturamento (NF-e)**: ao processar a NF-e, o sistema **não vincula o caixa** quando o **título já estiver vinculado** a outro — evita duplicidade.
+- 🔔 **Logs**: **reestruturação** do modelo de logs para acompanhamento técnico mais claro.
+- 🧾 **Pedido**: **correção** no **carregamento da Condição de Pagamento**.
+- 🗑️ **Pedido — Excluir selecionados**: agora o sistema **valida todos os títulos** antes de efetivar a exclusão. 
+- 💸 **Desconto**: tela atualizada para **mostrar o total de produtos sem impostos** (referência mais clara).
+- 📥 **Pedido ↔ Pedido**: na **importação de pedido para pedido**, trazer as **informações de cálculo de m²**.
+- 🛒 **Compras (XML)**: **vinculação de comandos** ao **plano** e **módulo** durante a importação.
+- 🧰 **SQL**: melhoria na **exceção** com **detalhes para log**.
+- 🏭 **Produção**: **tela de cadastro de etapas** aprimorada (usabilidade).
+- 🛒 **PDV**: tratamento para **digitação incorreta** no **campo de leitura**.
+- 🧾 **NFC-e (Contingência)**: ao processar, **exibir mensagem** e **atualizar o registro** em tela.
+- 🔁 **Devolução**: **correção** na **listagem de Notas Referenciadas**.
+
+**Banco de Dados**  
+Atualizações nas *views*:  
+- `VW_PCP_ETAPAS`  
+- `VW_MOV_ESTOQUE_REF`
+
+---
 ## **🚀 1.7.1363** – *03/11/2025*  
 **Novidades & Melhorias**  
 - 🧾 **Faturamento**: ao **processar a NF-e**, o sistema **não vincula o caixa** quando o **título já estiver vinculado** a outro caixa — evita duplicidade e inconsistências.
