@@ -3,6 +3,13 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.8.1367** – *12/11/2025*  
+**Novidades & Melhorias**  
+- 🧾 **[Pedido]**: corrigido comportamento ao alterar um pedido com **condição de pagamento**.  
+  Agora, ao excluir a condição para adicionar uma nova forma de pagamento, o sistema remove corretamente o registro anterior antes de salvar o pedido, evitando inconsistências.  
+- 🔢 **[Integração Mercos]**: correção no **limite de casas decimais** em valores importados da integração, garantindo maior precisão nos cálculos.
+
+---
 ## **🚀 1.8.1366** – *11/11/2025*  
 **Novidades & Melhorias**  
 - 📄 **[Romaneio]**: criada impressão de **DANFE** no Romaneio (somente selecionados), seguindo a sequência do campo *ordem para impressão*.  
