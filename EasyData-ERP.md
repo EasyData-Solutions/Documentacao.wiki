@@ -3,6 +3,31 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.8.1365** – *11/11/2025*  
+**Novidades & Melhorias**  
+- 💳 **TEF PayGo**: adicionada **integração TEF** para ampliar as opções de pagamento no PDV.  
+- 🔐 **Permissões**: nova função para **remover permissões obsoletas** que o sistema não usa mais.  
+- 🔗 **Pedido Externo**: configuração para **importar pedidos já bloqueados** automaticamente (controle e revisão antes da venda).  
+- 🔁 **Mercos (integração)**: no envio da **condição de pagamento**, agora o **valor mínimo é multiplicado pela quantidade de parcelas**.  
+- 🗒️ **Pedido Externo → Atividades**: criada **aba de atividades/comentários** e, ao **gerar a venda**, essas atividades são **levadas para o pedido interno**.  
+- 🔄 **Devolução (NF-e)**: na importação de NF-e, agora **lista apenas NF-e autorizadas**.  
+- 🧾 **Faturamento**: **ajuste nas colunas** da **listagem de documentos referenciados** (leitura mais clara).  
+- 🚚 **Romaneio (impressão)**: opção para **imprimir somente os pedidos selecionados** e **respeitar a sequência de ordem** definida nos pedidos.  
+- 🧾 **Recibo**: correção para que o **campo de observação** possa **quebrar linha** em textos longos.  
+- 🧾 **Faturamento NF-e**:  
+  - **melhoria na marca d’água** do DANFE;  
+  - ao **mudar a operação**, se **não houver DIFAL**, os valores de DIFAL são **zerados** automaticamente;  
+  - **importar devolução** sem exigir **validação de estoque**.  
+- 📋 **Copiar texto (listagens)**: correção no **CTRL+C** para listagens com **modelo de dados distinto**.
+
+**Banco de Dados**  
+Atualizações nas *views*:  
+- `VW_FATURAMENTO_REF`  
+- `QS_VENDAS_LUCRATIVIDADE_UNION`  
+- `QS_VENDAS_LUCRATIVIDADE_GERAL`  
+- `QS_PREVENDA_LUCRATIVIDADE_GERAL`
+
+---
 ## **🚀 1.7.1364** – *04/11/2025*  
 **Novidades & Melhorias**  
 - 🧾 **Faturamento (NF-e)**: ao processar a NF-e, o sistema **não vincula o caixa** quando o **título já estiver vinculado** a outro — evita duplicidade.
