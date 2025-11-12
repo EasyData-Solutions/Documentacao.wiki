@@ -5,19 +5,18 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 ## **🚀 1.8.1366** – *11/11/2025*  
 **Novidades & Melhorias**  
-- 💳 **[PDV / TEF PayGo]**: integração nativa com o **TEF PayGo**, permitindo processar pagamentos de **crédito**, **débito** e **PIX** diretamente pelo EasyData ERP. A comunicação foi implementada via **PayGoWeb**, garantindo maior estabilidade e conformidade com os padrões oficiais.  
-- ⚙️ **[Comprovantes Automáticos]**: o sistema agora gera e vincula automaticamente o comprovante TEF à venda, com opção de impressão direta junto ao cupom fiscal.  
-- 💬 **[PinPad]**: suporte a **mensagens personalizadas na tela do PinPad**, como “Aguardando cartão”, “Transação em andamento” e “Aguarde aprovação”, aprimorando a experiência do operador e do cliente.  
-- 🔒 **[Segurança e Logs]**: implementação de logs detalhados e validação de status de transações para maior rastreabilidade e auditoria.  
-- 🧠 **[Infraestrutura TEF]**: criada uma camada de abstração para futuras integrações com outras adquirentes, preparando o ambiente para novas formas de pagamento e manutenção simplificada.  
-- 💡 **[UX PDV]**: ajustes visuais e de mensagens no fluxo de finalização de venda, deixando o processo mais claro e intuitivo ao operador.
-
-**Banco de Dados**  
-- Atualizações nas *views*:  
-  - `VW_PAGAMENTOS_TEF`  
-  - `VW_TRANSACOES_TEF_PAYGO`  
-  - `VW_PDV_FECHAMENTO_CAIXA`
-
+- 📄 **[Romaneio]**: criada impressão de **DANFE** no Romaneio (somente selecionados), seguindo a sequência do campo *ordem para impressão*.  
+- 🧾 **[Romaneio]**: impressão de boletos passa a seguir a **sequência do campo ordem para impressão**.  
+- 📦 **[Romaneio]**: impressão de pedidos ajustada para imprimir **somente os selecionados**.  
+- 🔔 **[Devolução]**: adicionado **aviso** ao optar por abatimento em parcelas quando não houver nenhuma parcela em aberto.  
+- 🔒 **[Pedido Externo]**: corrigida **permissão** para adicionar comentário vinculado ao módulo de pedido externo.  
+- 🧩 **[Devolução]**: correção no campo de **número da NFe vinculada**.  
+- 🧾 **[Devolução]**: adicionado campo para **NFe Emitida**.  
+- 🧠 **[Funções SQL]**: incluído **bloqueio** para acesso às Funções SQL, permitindo uso apenas com **autenticação do usuário Suporte**.  
+- ⚙️ **[Menu]**: criado **atalho F11** para abrir diretamente o módulo **Funções SQL**.  
+- 🧹 **[Pedido]**: ao excluir financeiro, agora o sistema **limpa dados de edição** automaticamente.  
+- 📋 **[Listagens]**: melhoria ao **copiar e colar listagens** do sistema, removendo quebras de linha indevidas.  
+- 💰 **[Faturamento]**: corrigida importação de **devolução não vinculada à NFe ou NFCe**.
 
 ---
 ## **🚀 1.8.1365** – *11/11/2025*  
