@@ -75,6 +75,27 @@ Atualizações nas *views*:
 > Para detalhes por versão menor/patch, consulte a página **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es---changelog)** ou a Wiki de releases.
 
 ---
+## 🟩 1.8 — TEF PayGo & Pagamentos Integrados
+
+### O que mudou
+- Integração nativa com **TEF PayGo** no PDV, permitindo transações de **crédito**, **débito** e **PIX** diretamente pelo EasyData ERP.  
+- Comunicação via **PayGoWeb** com suporte a **pinpads homologados** (Gertec, Ingenico, Elgin, entre outros).  
+- Retorno automático das **autorizações** e **comprovantes**, com vinculação direta ao documento de venda e ao caixa.  
+- Padronização da camada de TEF para **futuras adquirentes**, ampliando a rastreabilidade das transações.
+
+### Impacto
+- Redução de erros de digitação de valores e divergências entre venda e pagamento.  
+- Maior velocidade na finalização das vendas e **experiência mais fluida no PDV**.  
+- Aumento da segurança e confiabilidade das operações, com **registros integrados** para conferência e auditoria.  
+- Base preparada para **expansão de novos meios de pagamento** (carteiras digitais, PIX integrado ao fluxo do PDV, etc.).
+
+### Ações recomendadas
+- Validar junto à **EasyData** os requisitos para uso do **PayGoWeb** (contrato, infraestrutura e pinpad compatível).  
+- Configurar o **TEF PayGo** nas estações de PDV seguindo o **passo a passo disponível na Wiki / Suporte EasyData**.  
+- Realizar **testes de transação** (crédito, débito e PIX) em ambiente controlado antes de liberar em produção.  
+- Orientar **operadores de caixa** sobre o novo fluxo integrado, evitando o uso paralelo de maquinetas não integradas.
+
+---
 
 ## 🟩 1.7 — Plataforma & Dispositivos
 **O que mudou**
