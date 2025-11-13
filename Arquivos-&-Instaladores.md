@@ -12,6 +12,7 @@
 |--------------------------|--------------------------------------------------------|----------|
 | 💻 **EasyData Suporte (Client)** | Instalador do suporte remoto acesso resumido           | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte_client.exe) |
 | 🖥️ **EasyData Suporte (Admin)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte_admin.exe) |
+| 🤖 **EasyData Suporte (Android)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte.apk) |
 
 
 ### 💻 TEF
