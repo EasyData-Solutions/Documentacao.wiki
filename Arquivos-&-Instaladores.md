@@ -12,7 +12,10 @@
 |--------------------------|--------------------------------------------------------|----------|
 | 💻 **EasyData Suporte (Client)** | Instalador do suporte remoto acesso resumido           | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte_client.exe) |
 | 🖥️ **EasyData Suporte (Admin)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte_admin.exe) |
-| 🤖 **EasyData Suporte (Android)**| Instalador do suporte remoto acesso completo       | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte.apk) |
+| 🖥️ **EasyData Suporte (Android)**| Instalador do suporte remoto para dispositivos android       | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte.apk) |
+| 🖥️ **EasyData Suporte (Linux (Ubuntu/Debian))**| Instalador do suporte remoto para dispositivos Linux distribuição (Ubuntu ou Debian)| [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte-x86_64.deb) |
+| 🖥️ **EasyData Suporte (Mac OS (ARM))**| Instalador do suporte remoto para dispositivos Mac OS (ARM)| [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte-arm64.dmg) |
+| 🖥️ **EasyData Suporte (Mac OS (x64))**| Instalador do suporte remoto para dispositivos Mac OS (ARM)| [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/easydatasuporte-x64.dmg) |
 
 
 ### 💻 TEF
