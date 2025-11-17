@@ -3,6 +3,39 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.8.1368** – *13/11/2025*  
+**Novidades & Melhorias**  
+- ⚙️ **[Configuração]**: corrigida função de salvar ao alterar dados de leitura de **código de barras selecionado**.  
+- 🔗 **[Integração Mercos]**:  
+  - Envio da **atividade principal do cliente** para o Mercos.  
+  - Ajuste para **não enviar a referência do produto** nas observações do produto.  
+- 💳 **[Retorno]**: integração com **retornos de cartão** implementada.  
+- 🧾 **[Retornos]**: correção na **importação de retornos de cartões**.  
+- 💰 **[Pedido]**: ao excluir financeiro, agora o sistema **limpa os dados de edição** do financeiro corretamente.  
+
+**Padronização de Cadastro – Limpeza de Registros Filhos**  
+Implementado ajuste geral para garantir que, ao **carregar um novo registro**, o sistema **limpe automaticamente os registros filhos em edição**, evitando inconsistências e dados residuais.  
+A atualização abrange os seguintes módulos:  
+- 🚗 **[Veículos]**  
+- 📦 **[Transferência Locais Estoque]**  
+- 🧾 **[Produtos]**  
+- 🧾 **[Pedido]**  
+- 🔗 **[Pedido Externo]**  
+- 🧾 **[Pedido Administrativo]**  
+- ⚙️ **[Ordem Produção]**  
+- 📦 **[Ordem Fornecimento]**  
+- 💰 **[Orçamento]**  
+- 🧮 **[NCM]**  
+- 📤 **[Movimento Estoque Saída]**  
+- 📥 **[Movimento Estoque Entrada]**  
+- 🚚 **[MDF-e]**  
+- 🧾 **[Faturamento]**  
+- 🔄 **[Devolução]**  
+- 📑 **[CT-e]**  
+- 📊 **[Contagem Estoque]**  
+- 🚛 **[Conhecimento Frete]**
+
+---
 ## **🚀 1.8.1367** – *12/11/2025*  
 **Novidades & Melhorias**  
 - 🧾 **[Pedido]**: corrigido comportamento ao alterar um pedido com **condição de pagamento**.  
