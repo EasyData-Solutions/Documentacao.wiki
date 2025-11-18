@@ -3,6 +3,25 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.8.1369** – *14/11/2025*  
+**Novidades & Melhorias**  
+- 🏭 **[Ordem Produção]**: correção na baixa de estoque de matéria-prima para cada estoque (Gerencial e Contábil).  
+- 💰 **[Faturamento]**: validação de estoque passa a considerar corretamente a **operação do CFOP**.  
+- 📤 **[Movimento Saída]**: melhoria na definição do **CFOP** utilizado na operação de **Devolução**.  
+- 📊 **[Fluxo Diário]**: reestruturação completa da tela e das impressões de **fechamento de PDV** e **fluxo diário**, garantindo melhor desempenho e legibilidade.  
+- 🧮 **[NCM]**: correção no **carregamento da tela** de NCM.  
+- 🚚 **[MDF-e]**: corrigido problema ao editar documentos no MDF-e — itens em edição agora são removidos corretamente.  
+- 📦 **[Produtos]**: correção no **carregamento da tela de Produtos**, evitando inconsistências ao iniciar um novo registro.
+
+**Banco de Dados**  
+- Atualizações nas *views*:  
+  - `VW_DEVOLUCAO`  
+  - `VW_ESTOQUE`  
+  - `VW_ESTOQUE_LOCAIS_UNION`  
+  - `VW_ESTOQUE_LOCAIS_PCP_COMPOSICAO`  
+  - `VW_ESTOQUE_PCP_COMPOSICAO`
+
+---
 ## **🚀 1.8.1368** – *13/11/2025*  
 **Novidades & Melhorias**  
 - ⚙️ **[Configuração]**: corrigida função de salvar ao alterar dados de leitura de **código de barras selecionado**.  
