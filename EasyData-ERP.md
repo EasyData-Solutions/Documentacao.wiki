@@ -3,6 +3,12 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.8.1370** – *15/11/2025*  
+**Novidades & Melhorias**  
+- 💵 **[Fechamento PDV]** Ajuste no tratamento de vendas realizadas no dia que geram **duplicata carteira** e são baixadas no mesmo dia.  
+  Agora, nesses casos, o sistema registra corretamente como **recebimento**, evitando duplicidade e divergências no fechamento.
+
+---
 ## **🚀 1.8.1369** – *14/11/2025*  
 **Novidades & Melhorias**  
 - 🏭 **[Ordem Produção]**: correção na baixa de estoque de matéria-prima para cada estoque (Gerencial e Contábil).  
