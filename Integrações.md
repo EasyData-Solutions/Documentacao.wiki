@@ -7,9 +7,9 @@
 
 ## 🧾 Boletos — CNAB
 
-| Banco | Carteiras |
+| Banco | Carteiras (Variações) |
 |---|---|
-| Banco do Brasil | 11, 17 |
+| Banco do Brasil | 11(019), 17(019, 027, 035, 043) |
 | Banco do Nordeste | 1, 4, 5 |
 | Santander | 1, 101 |
 | Banrisul | 1 |
@@ -18,8 +18,8 @@
 | Bradesco | 05, 09 |
 | Itaú | 109, 112, 138, 153, 157 |
 | Safra | 1 |
-| Sicredi | 1 |
-| Sicoob | 1, 2 |
+| Sicredi | 1(A) |
+| Sicoob | 1(01, 02) |
 | Banco Inter | 112 |
 
 ---
@@ -44,14 +44,53 @@
 | Santander | Ativo |
 | Itaú | Em testes |
 
+## 💳 PIX — Integração (TEF PayGo)
+
+| Banco | Status |
+|---|---|
+| C6 Bank | Ativo |
+| Itaú | Ativo |
+| Cielo | Ativo |
+| Sipag | Ativo |
+| Sicredi | Ativo  |
+
+
 ---
 
-## 🤝 Plataformas de terceiros
+## 💳 Autorizadores TEF (PayGo)
+
+| Banco |
+|---|
+| C6 Pay |
+| Rede |
+| Cielo |
+| Getnet |
+| Bin/Fiserv |
+| Banrisul/Vero |
+| Stone |
+| PagSeguro/PagBank |
+| SafraPay |
+| Sipag |
+| Ticket Log |
+| GlobalPayments/EntrePayments |
+| CTF |
+| DMCard |
+| Conductor/Dock |
+| RV |
+| Credishop |
+| Banese Card/Mulvi |
+| Mercado Pago |
+
+---
+
+## 🤝 Plataformas parceiras
 
 | Plataforma | Status |
 |---|---|
 | SuasVendas | Em andamento |
 | Mercos | Ativo |
+| EasyVendas | Ativo |
+| Fox Sync e-Commerce | Ativo |
 
 ---
 
@@ -67,6 +106,8 @@
 | EasyData.Licenca | Licenciamento de dispositivo |
 | EasyData.Files | Hospedagem de arquivos |
 | EasyData.WS | Integração com app de vendas externas ForceSystem |
+| PayGo Windows | Integração com solução TEF PayGo |
+| Multiplus Card | Integração com solução TEF Multiplus Card Dial e DLL Transparente|
 
 ---
 
