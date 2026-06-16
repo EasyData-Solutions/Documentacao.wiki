@@ -30,11 +30,8 @@
 
 | Arquivo                | Descrição                                              | Download |
 |--------------------------|--------------------------------------------------------|----------|
-| 🏦 **Driver PinPad Gertec PPC**       | Driver PinPad Gertec PPC900/910/920/930         | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/driver-gertec-ppc.zip) |
-| 🏦 **Driver Sicredi**     | Driver bancário para integração Sicredi                 | [⬇️ Baixar](LINK_DRIVER_SICREDI) |
-| 🏦 **Driver BNB**         | Driver bancário para Banco do Nordeste                  | [⬇️ Baixar](LINK_DRIVER_BNB) |
-| 🖨️ **Epson/Elgin**        | Instalador de suporte a impressoras Epson/Elgin         | [⬇️ Baixar](LINK_DRIVER_EPSON_ELGIN) |
-| 🖨️ **Daruma**             | Configuração de impressoras Daruma                      | [⬇️ Baixar](LINK_DRIVER_DARUMA) |
+| 🖨️ **Driver PinPad Gertec PPC**       | Driver PinPad Gertec PPC900/910/920/930         | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/driver-gertec-ppc.zip) |
+
 
 
 ### 🗄️ Banco de Dados
