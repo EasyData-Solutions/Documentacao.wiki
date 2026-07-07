@@ -24,6 +24,21 @@
 
 ---
 
+## 🧾 Extrato Bancário - OFX
+
+| Banco |
+|---|
+| Sicoob |
+| Santander | 
+| Banco Inter |
+| Banco do Brasil |
+| Itaú |
+| Caixa Econômica Federal |
+| Bradesco |
+| Banco do Nordeste |
+
+---
+
 ## 🧾 Boletos — API
 
 | Banco | Status |
@@ -53,6 +68,7 @@
 | Cielo | Ativo |
 | Sipag | Ativo |
 | Sicredi | Ativo  |
+| Bradesco | Ativo  |
 
 
 ---
