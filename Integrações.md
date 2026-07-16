@@ -28,6 +28,7 @@
 
 | Banco |
 |---|
+| Sicredi |
 | Sicoob |
 | Santander | 
 | Banco Inter |
