@@ -28,3 +28,26 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
   - `VW_ESTOQUE_PCP_COMPOSICAO`
 
 ---
+
+
+# 🏷️ Versões Principais (Major Versions)
+
+> Visão geral das **mudanças estruturais** por versão principal.  
+> Para detalhes por versão menor/patch, consulte a página **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es---changelog)**.
+
+---
+
+## 🟥 1.0 — Base Tecnológica
+**O que mudou**
+- 🧱 **Runtime**: atualização para **.NET 7.0**.
+
+**Impacto**
+- Melhora de **performance** e **segurança** de base.
+
+**Ações recomendadas**
+- Garantir compatibilidade de **plugins** e **extensões**.
+
+---
+
+## 📌 Notas 
+- **Releases menores/patches**: consulte o **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es---changelog)** para correções e incrementos contínuos.
