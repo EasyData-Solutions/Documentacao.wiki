@@ -40,6 +40,14 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 - 📦 **[PRODUTOS]**: Carrossel de fotos em produtos com múltiplas imagens.
 
 
+---
+## **🚀 1.2.115** – *31/07/2026*  
+**Novidades & Melhorias**  
+- 📦 **[NOVO PEDIDO]**: Data de inadimplencia no resumo financeiro do cliente.
+- 👤 **[PERFIL]**: Data de inadimplencia nas informações de perfil do usuário.
+- 📦 **[PEDIDO]**: Validação de inadimplencia, liberar o usuario com venda inadimplente liberada, mesmo que exceda os dias de bloqueio definidos pela empresa
+
+
 # 🏷️ Versões Principais (Major Versions)
 
 > Visão geral das **mudanças estruturais** por versão principal.  
