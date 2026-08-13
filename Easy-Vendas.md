@@ -3,43 +3,52 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
-## **🚀 1.8.1370** – *15/11/2025*  
+## **🚀 1.2.120** – *12/08/2026*  
 **Novidades & Melhorias**  
-- 💵 **[Fechamento PDV]** Ajuste no tratamento de vendas realizadas no dia que geram **duplicata carteira** e são baixadas no mesmo dia.  
-  Agora, nesses casos, o sistema registra corretamente como **recebimento**, evitando duplicidade e divergências no fechamento.
+- 📦 **[PEDIDOS]**: Nome da empresa na tela de novo pedido, para melhor visualização e menos confusão.
+- 📦 **[PEDIDOS]**: Número de registro do cliente na listagem de clientes, para facilitar a busca e visualização.
+- 📦 **[PEDIDOS]**: Checkbox de seleção de pedidos sempre aparece na listagem.
+- 📦 **[PEDIDOS]**: Criação de funcionalidade de envio de pedidos diretamente da tela de detalhes.
+
 
 ---
-## **🚀 1.8.1369** – *14/11/2025*  
+## **🚀 1.2.119** – *07/08/2026*  
 **Novidades & Melhorias**  
-- 🏭 **[Ordem Produção]**: correção na baixa de estoque de matéria-prima para cada estoque (Gerencial e Contábil).  
-- 💰 **[Faturamento]**: validação de estoque passa a considerar corretamente a **operação do CFOP**.  
-- 📤 **[Movimento Saída]**: melhoria na definição do **CFOP** utilizado na operação de **Devolução**.  
-- 📊 **[Fluxo Diário]**: reestruturação completa da tela e das impressões de **fechamento de PDV** e **fluxo diário**, garantindo melhor desempenho e legibilidade.  
-- 🧮 **[NCM]**: correção no **carregamento da tela** de NCM.  
-- 🚚 **[MDF-e]**: corrigido problema ao editar documentos no MDF-e — itens em edição agora são removidos corretamente.  
-- 📦 **[Produtos]**: correção no **carregamento da tela de Produtos**, evitando inconsistências ao iniciar um novo registro.
+- 👤 **[Clientes]**: Correção de bug que impossibilitava a **sincronização dos clientes** ao limpar dados da aplicação
 
-**Banco de Dados**  
-- Atualizações nas *views*:  
-  - `VW_DEVOLUCAO`  
-  - `VW_ESTOQUE`  
-  - `VW_ESTOQUE_LOCAIS_UNION`  
-  - `VW_ESTOQUE_LOCAIS_PCP_COMPOSICAO`  
-  - `VW_ESTOQUE_PCP_COMPOSICAO`
 
 ---
+## **🚀 1.2.118** – *06/08/2026*  
+**Novidades & Melhorias**  
+- 👤 **[Clientes]**: Correção de bloqueios (Cliente inativo e cliente bloqueado) na listagem de clientes.
+
+
+---
+## **🚀 1.2.117** – *04/08/2026*  
+**Novidades & Melhorias**  
+- 💵 **[FLEX]**: Corrigindo mensagens de erro de Saldo Flex indisponível em contas sem Flex ativo.
+- 📦 **[PEDIDOS]**: Implementação de reversão de liberações de supervisor, caso alguma liberação de desconto/acréscimo esteja incorreta é possível reverter esse registro.
+- 📦 **[PEDIDOS]**: Mensagem de bloqueio/liberação de supervisor agora mostra o nome do supervisor responsável.
+
+
+---
+## **🚀 1.2.116** – *03/08/2026*  
+**Novidades & Melhorias**  
+- 📦 **[PEDIDOS]**: Mensagem de bloqueio/liberação de supervisor agora mostra o nome do supervisor responsável.
+- 🗑️ **[LIMPEZA DE DADOS]**: Ferramenta de limpeza de dados integrada ao aplicativo não fecha mais o app, apenas desloga a conta do usuário/vendedor.
+- 📄 **[PDF]**: Geração de PDF de pedidos quando a empresa não possui um modelo de impressão salvo, modelo padrão é acionado.
+- 📦 **[PRODUTOS]**: Carrossel de fotos em produtos com múltiplas imagens.
 
 
 # 🏷️ Versões Principais (Major Versions)
 
 > Visão geral das **mudanças estruturais** por versão principal.  
-> Para detalhes por versão menor/patch, consulte a página **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/EasyData-ERP#-novidades-das-%C3%BAltimas-vers%C3%B5es---changelog)**.
-
+- **Releases menores/patches**: consulte o **[Changelog](https://github.com/EasyData-Solutions/Documentacao/wiki/Easy-Vendas#-novidades-das-%C3%BAltimas-vers%C3%B5es---changelog)** para correções e incrementos contínuos.
 ---
 
 ## 🟥 1.0 — Base Tecnológica
 **O que mudou**
-- 🧱 **Runtime**: atualização para **.NET 7.0**.
+- 🧱 **Runtime**: atualização para **React Native**.
 
 **Impacto**
 - Melhora de **performance** e **segurança** de base.
