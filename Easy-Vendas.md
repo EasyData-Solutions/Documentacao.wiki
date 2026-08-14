@@ -5,10 +5,10 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 ## **🚀 1.2.120** – *12/08/2026*  
 **Novidades & Melhorias**  
-- 📦 **[PEDIDOS]**: Nome da empresa na tela de novo pedido, para melhor visualização e menos confusão.
-- 📦 **[PEDIDOS]**: Número de registro do cliente na listagem de clientes, para facilitar a busca e visualização.
-- 📦 **[PEDIDOS]**: Checkbox de seleção de pedidos sempre aparece na listagem.
-- 📦 **[PEDIDOS]**: Criação de funcionalidade de envio de pedidos diretamente da tela de detalhes.
+- 📦 **[PEDIDOS]**: Nome da empresa na tela de novo pedido, para **melhor visualização** e menos confusão.
+- 📦 **[PEDIDOS]**: **Número de registro** do cliente na listagem de clientes, para facilitar a busca e visualização.
+- 📦 **[PEDIDOS]**: **Checkbox** de seleção de pedidos sempre aparece na listagem.
+- 📦 **[PEDIDOS]**: Criação de funcionalidade de **envio de pedidos** diretamente da tela de detalhes.
 
 
 ---
@@ -20,32 +20,31 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 ## **🚀 1.2.118** – *06/08/2026*  
 **Novidades & Melhorias**  
-- 👤 **[Clientes]**: Correção de bloqueios (Cliente inativo e cliente bloqueado) na listagem de clientes.
+- 👤 **[Clientes]**: Correção de **bloqueios** (Cliente inativo e cliente bloqueado) na listagem de clientes.
 
 
 ---
 ## **🚀 1.2.117** – *04/08/2026*  
 **Novidades & Melhorias**  
-- 💵 **[FLEX]**: Corrigindo mensagens de erro de Saldo Flex indisponível em contas sem Flex ativo.
-- 📦 **[PEDIDOS]**: Implementação de reversão de liberações de supervisor, caso alguma liberação de desconto/acréscimo esteja incorreta é possível reverter esse registro.
-- 📦 **[PEDIDOS]**: Mensagem de bloqueio/liberação de supervisor agora mostra o nome do supervisor responsável.
+- 💵 **[FLEX]**: Corrigindo **mensagens de erro** de Saldo Flex indisponível em contas sem Flex ativo.
+- 📦 **[PEDIDOS]**: Implementação de **reversão de liberações** de supervisor, caso alguma liberação de desconto/acréscimo esteja incorreta é possível reverter esse registro.
+- 📦 **[PEDIDOS]**: Mensagem de bloqueio/liberação de supervisor agora mostra o **nome do supervisor responsável**.
 
 
 ---
 ## **🚀 1.2.116** – *03/08/2026*  
 **Novidades & Melhorias**  
-- 📦 **[PEDIDOS]**: Mensagem de bloqueio/liberação de supervisor agora mostra o nome do supervisor responsável.
-- 🗑️ **[LIMPEZA DE DADOS]**: Ferramenta de limpeza de dados integrada ao aplicativo não fecha mais o app, apenas desloga a conta do usuário/vendedor.
-- 📄 **[PDF]**: Geração de PDF de pedidos quando a empresa não possui um modelo de impressão salvo, modelo padrão é acionado.
-- 📦 **[PRODUTOS]**: Carrossel de fotos em produtos com múltiplas imagens.
+- 🗑️ **[LIMPEZA DE DADOS]**: Ferramenta de **limpeza de dados** integrada ao aplicativo não fecha mais o app, apenas desloga a conta do usuário/vendedor.
+- 📄 **[PDF]**: Geração de PDF de pedidos quando a empresa não possui um modelo de impressão salvo, **modelo padrão** é acionado.
+- 📦 **[PRODUTOS]**: **Carrossel** de fotos em produtos com múltiplas imagens.
 
 
 ---
 ## **🚀 1.2.115** – *31/07/2026*  
 **Novidades & Melhorias**  
-- 📦 **[NOVO PEDIDO]**: Data de inadimplencia no resumo financeiro do cliente.
-- 👤 **[PERFIL]**: Data de inadimplencia nas informações de perfil do usuário.
-- 📦 **[PEDIDO]**: Validação de inadimplencia, liberar o usuario com venda inadimplente liberada, mesmo que exceda os dias de bloqueio definidos pela empresa
+- 📦 **[NOVO PEDIDO]**: Data de **inadimplência** no resumo financeiro do cliente.
+- 👤 **[PERFIL]**: Data de **inadimplência** nas informações de perfil do usuário.
+- 📦 **[PEDIDO]**: Validação de **inadimplência**, liberar o usuario com venda inadimplente liberada, mesmo que exceda os dias de bloqueio definidos pela empresa
 
 
 # 🏷️ Versões Principais (Major Versions)
