@@ -3,6 +3,16 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.2.121** (BETA) – *20/08/2026*  
+**Novidades & Melhorias** 
+- 💵 **[PAGAMENTO]**: Funcionalidade de desconto/acréscimo a partir da condição de pagamentos.
+- 📦 **[PRODUTOS]**: Prazo personalizado para exibição de produtos novos
+- 📦 **[PEDIDOS]**: Correção de bug que permitia envios de pedidos com desconto maior que o permitido.
+- 👤 **[CLIENTES]**:  Correção de validação do formulário de cadastro de novos clientes, agora as mensagens são mais diretas, mostrando o que é obrigatório ou que está faltando.
+- 👤 **[CLIENTES]**: Correção de clientes bloqueados/inativos, mostrando apenas o necessário e impedindo pedidos de clientes bloqueados.
+
+
+---
 ## **🚀 1.2.120** – *12/08/2026*  
 **Novidades & Melhorias**  
 - 📦 **[PEDIDOS]**: Nome da empresa na tela de novo pedido, para **melhor visualização** e menos confusão.
