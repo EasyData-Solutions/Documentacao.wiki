@@ -5,7 +5,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 
 
 ---
-## **🚀 1.2.122** (BETA) – *25/08/2026*  
+## **🚀 1.2.122** (BETA INTERNO) – *25/08/2026*  
 **Novidades & Melhorias** 
 - 👤 **[CLIENTES]**: Correção de bug que não **removia clientes** de vendedores que não são mais supervisionados.
 - 💵 **[PAGAMENTO]**: Funcionalidade que mostra as porcentagem de **desconto/acréscimo** de cada **condição de pagamento** na tela de informações adicionais
@@ -18,7 +18,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 ---
 
 
-## **🚀 1.2.121** (BETA) – *20/08/2026*  
+## **🚀 1.2.121** (BETA INTERNO) – *20/08/2026*  
 **Novidades & Melhorias** 
 - 💵 **[PAGAMENTO]**: Funcionalidade de **desconto/acréscimo** a partir da **condição de pagamentos**.
 - 📦 **[PRODUTOS]**: **Prazo personalizado** para exibição de produtos novos
