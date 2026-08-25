@@ -2,14 +2,29 @@
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyVendas**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
+
+
 ---
+## **🚀 1.2.122** (BETA) – *25/08/2026*  
+**Novidades & Melhorias** 
+- 👤 **[CLIENTES]**: Correção de bug que não **removia clientes** de vendedores que não são mais supervisionados.
+- 💵 **[PAGAMENTO]**: Funcionalidade que mostra as porcentagem de **desconto/acréscimo** de cada **condição de pagamento** na tela de informações adicionais
+- 📦 **[PRODUTOS]**: Melhoria na exibição de produtos, a partir do **estoque** disponível.
+- 📦 **[PRODUTOS]**: Remoção de **filtros** de estoque e fotos dos produtos.
+- 👤 **[CLIENTES]**: Filtragem de **clientes** a partir do vendedor, quando o aplicativo é usado por um **supervisor**.
+- ⚙️ **[CONFIGURAÇÕES]**: Nova configuração de exibição de produtos apenas com **estoque positivo**.
+- ⚙️ **[CONFIGURAÇÕES]**: Nova configuração de **bloqueio** na criação de clientes.
+- 📦 **[PEDIDOS]**: Correção de bug que não **removia pedidos** de vendedores que não são mais supervisionados e de supervisores sem acesso a visualização de pedidos de vendedores supervisionados.
+---
+
+
 ## **🚀 1.2.121** (BETA) – *20/08/2026*  
 **Novidades & Melhorias** 
-- 💵 **[PAGAMENTO]**: Funcionalidade de desconto/acréscimo a partir da condição de pagamentos.
-- 📦 **[PRODUTOS]**: Prazo personalizado para exibição de produtos novos
-- 📦 **[PEDIDOS]**: Correção de bug que permitia envios de pedidos com desconto maior que o permitido.
-- 👤 **[CLIENTES]**:  Correção de validação do formulário de cadastro de novos clientes, agora as mensagens são mais diretas, mostrando o que é obrigatório ou que está faltando.
-- 👤 **[CLIENTES]**: Correção de clientes bloqueados/inativos, mostrando apenas o necessário e impedindo pedidos de clientes bloqueados.
+- 💵 **[PAGAMENTO]**: Funcionalidade de **desconto/acréscimo** a partir da **condição de pagamentos**.
+- 📦 **[PRODUTOS]**: **Prazo personalizado** para exibição de produtos novos
+- 📦 **[PEDIDOS]**: Correção de bug que permitia envios de pedidos com **desconto maior que o permitido**.
+- 👤 **[CLIENTES]**:  Correção de **validação do formulário** de cadastro de novos clientes, agora as mensagens são mais diretas, mostrando o que é obrigatório ou que está faltando.
+- 👤 **[CLIENTES]**: Correção de clientes **bloqueados/inativos**, mostrando apenas o necessário e impedindo pedidos de clientes bloqueados.
 
 
 ---
