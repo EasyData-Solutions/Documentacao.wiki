@@ -3,6 +3,18 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 
+---
+## **🚀 1.2.123** (BETA INTERNO) – *28/08/2026*  
+**Novidades & Melhorias** 
+- 📱 **[DESIGN]**: Melhorias visuais e de layout, para melhor usabilidade e visualização do aplicativo
+  - Novo Header com input de busca adaptável, e com opções de filtro, menor e aproveitando melhor o espaço utilizado.
+  - Novas visualizações de produtos, com as mesmas informações, porém ajustado para mais tamanhos de telas e de forma mais agradável.
+  - Home page ajustada, para melhor aproveitamento do espaço disponível em telas.
+  - Ajustes na listagem dos clientes, e na disposição das informações no detalhamento do cliente.
+  - Correção de alguns cards e estilos no modo escuro, que impossibilitava ou atrapalhava a leitura das informações.
+
+
+
 
 ---
 ## **🚀 1.2.122** (BETA INTERNO) – *25/08/2026*  
