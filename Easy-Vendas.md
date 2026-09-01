@@ -3,6 +3,17 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 
+
+
+---
+## **🚀 1.2.124** – *01/09/2026*  
+**Novidades & Melhorias** 
+- 📦 **[PEDIDOS]**: Novo alerta de pedidos em aberto fora do período do filtro ativo.
+- 👤 **[CLIENTES]**: Correção de bug que impossibilitava a sincronização de clientes de vendedores supervisionados.
+- 📦 **[PRODUTOS]**: Ajustes nos itens e informações da tela de detalhes dos produtos.
+- 📱 **[DESIGN]**: Nova Splash Screen e ícones.
+
+
 ---
 ## **🚀 1.2.123** (BETA INTERNO) – *28/08/2026*  
 **Novidades & Melhorias** 
@@ -12,8 +23,6 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
   - Home page ajustada, para melhor aproveitamento do espaço disponível em telas.
   - Ajustes na listagem dos clientes, e na disposição das informações no detalhamento do cliente.
   - Correção de alguns cards e estilos no modo escuro, que impossibilitava ou atrapalhava a leitura das informações.
-
-
 
 
 ---
