@@ -2,7 +2,19 @@
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyVendas**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
+---
+## **🚀 1.2.125** – *02/09/2026*  
+**Novidades & Melhorias** 
 
+- **[HOMEPAGE]**: Botão de voltar da opção de trocar empresa, desloga do vendedor atual.
+- **[PEDIDOS]**: Novo alerta de pedidos em aberto fora do período do filtro ativo.
+- **[PEDIDOS]**: Ajustes de cálculos de pedidos, mudanças na ordem de cálculos de descontos/acréscimos, para englobar os ajustes de condição de pagamento.
+- **[COND. DE PAGAMENTO]**: Mudanças na abordagem de troca de condição, os descontos não são mais zerados, e sim recalculados se baseando na nova condição de pagamento.
+- **[CLIENTES]**: Correção de bug que impossibilitava a sincronização de clientes de vendedores supervisionados.
+- **[FILTROS]**: Input de pesquisa nos dropdowns de filtros, nas telas de listagem de cliente e listagem de pedidos.  
+- **[PRODUTOS]**: Ajustes nos itens e informações da tela de detalhes dos produtos.
+- **[DESIGN]**: Nova Splash Screen e ícones.
+- **[DESIGN]**: Animações nos ícones de filtros.
 
 
 ---
