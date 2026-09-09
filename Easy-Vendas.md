@@ -3,6 +3,32 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.2.128** – *09/09/2026*  
+**Novidades & Melhorias** 
+
+- 💵 **[LIMITES]**: Correção de bug que mostrava limites de 100% quando não havia descontos/acréscimos configurados.
+- 👤 **[PERFIL]**: Ajustes nos textos da tela de perfil
+- 💵 **[FLEX]**: Ajustes em pedidos utilizando desconto flex, casos sem saldo flex disponível e que excedem o desconto flex, agora podem ser aprovados pelo supervisor
+
+
+---
+## **🚀 1.2.127** – *08/09/2026*  
+**Novidades & Melhorias** 
+
+- 📦 **[EMPRESA]**: Nome da empresa atual sempre aparece no canto superior, para melhorar o suporte e evitar confusões na hora de fazer pedidos. 
+- 📦 **[PEDIDOS]**: Ajustes na visualização de totais de pedidos, voltando a mostrar os valores totais dos pedidos filtrados e mostrados na tela.
+
+
+---
+## **🚀 1.2.126** – *04/09/2026*  
+**Novidades & Melhorias** 
+
+- 📦 **[PEDIDOS]**: Ajuste no acréscimo percentual, corrigindo o valor enviado para o EasyData.
+- 📦 **[PEDIDOS]**: Ajustes visuais na tela de novos pedidos e detalhes de pedidos.
+- 📦 **[PEDIDOS]**: Nova funcionalidade de desconto automático de clientes.
+
+
+---
 ## **🚀 1.2.125** – *02/09/2026*  
 **Novidades & Melhorias** 
 
