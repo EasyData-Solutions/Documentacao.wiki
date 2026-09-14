@@ -3,6 +3,15 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.2.129** – *11/09/2026*  
+**Novidades & Melhorias** 
+
+- 💵 **[IMPOSTOS]**: Nova funcionalidade de cálculo de tributos, agora ao selecionar produtos é possível acompanhar os impostos que incidem no respectivo item.
+- 📦 **[PEDIDOS]**: Mudanças de layout para melhor visualização dos totais dos pedidos listados.
+- 📦 **[PRODUTOS]**: Correção de bug que atrapalhava a visualização da lista de produtos, principalmente em situações com muitos produtos.
+- 📦 **[PRODUTOS]**: Correção de bug que mostrava valor promocional em produtos fora do período de promoção.
+
+---
 ## **🚀 1.2.128** – *09/09/2026*  
 **Novidades & Melhorias** 
 
