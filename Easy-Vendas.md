@@ -3,7 +3,7 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
-## **🚀 1.2.129** – *11/09/2026*  
+## **🚀 1.2.129** (BETA INTERNO) – *11/09/2026*  
 **Novidades & Melhorias** 
 
 - 💵 **[IMPOSTOS]**: Nova funcionalidade de cálculo de tributos, agora ao selecionar produtos é possível acompanhar os impostos que incidem no respectivo item.
