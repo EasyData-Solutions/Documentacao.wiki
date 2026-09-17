@@ -3,6 +3,22 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.2.130** (BETA INTERNO) – *17/09/2026*  
+**Novidades & Melhorias** 
+
+- 📦 **[PRODUTOS]**: Correção na visualização dos nomes de produtos, quebra de linha quando o nome do produto é grande.
+- 📦 **[PRODUTOS]**: Adicão de filtro de grupos na listagem de produtos.
+- 📦 **[PRODUTOS]**: Adição de preço unitário por embalagem, em itens que possuem embalagem.
+- 📦 **[PRODUTOS]**: Adiciona estoque por quantidade de itens que possuem embalagem.
+- 💵 **[IMPOSTOS]**: Ajuste do icms st, considerando o st embutido da empresa escolhida. 
+- 📦 **[PEDIDOS]**: Adiciona os valores de tributação na tela de detalhes do pedido.
+- 📦 **[PEDIDOS]**: Retira o valor de produtos cancelados do totais do pedido.
+- 📦 **[PEDIDOS]**: Adiciona funcionalidade de edição de total de um produto.
+- 👤 **[CLIENTES]**: Filtro de adimplentes/inadimplentes na listagem de clientes.
+- 📱 **[SYNC]**: Ajuste na sincronização da tabela de tributação (ncm) e ajustes para diminuir a demora e lentidão pós sincronização.
+
+
+---
 ## **🚀 1.2.129** (BETA INTERNO) – *11/09/2026*  
 **Novidades & Melhorias** 
 
