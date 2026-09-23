@@ -3,6 +3,27 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 ---
+## **🚀 1.2.132** (BETA INTERNO) – *23/09/2026*  
+**Novidades & Melhorias** 
+
+- 📦 **[PRODUTOS]**: Correção de bug ao adicionar produtos com estoque negativo, com a configuração de controlar estoque ativo, que resultava no valor negativo no campo de quantidades do produto.
+- 📦 **[PEDIDOS]**: Correção do comportamento do input de totais do pedido, ao ser desfocado ou alterando quantidades, não estava sendo refletido no valor total.
+- 📦 **[PEDIDOS]**: Redesign do modal de personalização do produto.
+- 📦 **[PEDIDOS]**: Correção ao enviar pedido na tela de detalhes do pedido, nenhum indicativo era apresentado.
+- 📦 **[PEDIDOS]**: Refatoração dos filtros, na listagem de pedidos, agora vai ser possível selecionar qualquer combinação entre os filtros de status disponíveis.
+- 📦 **[PEDIDOS]**: Correção de bug que não mostrava pedidos feitos pelo vendedor logado, quando ele é um supervisor.
+- 📦 **[PEDIDOS]**: Correção do comportamento de input ao criar novo pedido, que não fechava ao transitar entre telas.
+- 📦 **[EMPRESA]**: Nome da empresa atual sempre aparece no canto superior, priorizando o nome de exibição configurado.
+
+
+---
+## **🚀 1.2.131** (BETA INTERNO) – *18/09/2026*  
+**Novidades & Melhorias** 
+
+- 📱 **[HOME]**: Utilização do nome exibição na tela inicial, caso esteja disponível, no lugar do nome fantasia.
+- 📱 **[SYNC]**: Corrige comportamento de erro na sincronização, quando acontece erros nos módulos, ele continua com dados salvos ou volta para a tela de login, evitando registros errados. 
+
+---
 ## **🚀 1.2.130** (BETA INTERNO) – *17/09/2026*  
 **Novidades & Melhorias** 
 
