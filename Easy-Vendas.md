@@ -2,6 +2,19 @@
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyVendas**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
+
+---
+## **🚀 1.2.133** (BETA INTERNO) – *25/09/2026*  
+**Novidades & Melhorias** 
+
+- 📦 **[PEDIDOS]**: Mais algumas mudanças dos filtros, na listagem de pedidos, agora vai ser possível selecionar qualquer combinação entre os filtros de status disponíveis.
+- 📦 **[PEDIDOS]**: Correção de bug que não mostrava pedidos enviados, feitos pelo vendedor logado, quando ele é um supervisor.
+- 📦 **[PEDIDOS]**: Corrige a visualização dos preços dos pedidos, considerando os preços vindos dos cálculos de tributos.
+- 📦 **[PEDIDOS]**: Corrige aplicação de descontos da condição de pagamento, não adiciona desconto nos produtos em promoção.
+- 📦 **[PRODUTOS]**: Correção de produtos novos, mostrando nos cards a medalha de produto novo.
+- 📦 **[PRODUTOS]**: Adiciona mais algumas mudanças de design na tela de personalização de produto, dentro do pedido novo.
+
+
 ---
 ## **🚀 1.2.132** (BETA INTERNO) – *23/09/2026*  
 **Novidades & Melhorias** 
