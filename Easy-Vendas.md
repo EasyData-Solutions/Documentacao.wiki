@@ -4,6 +4,18 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 
 
 ---
+## **🚀 1.2.133** (BETA INTERNO) – *01/10/2026*  
+**Novidades & Melhorias** 
+
+- 💵 **[IMPOSTOS]**: Correção nos valores do cálculo de ICMS-ST.
+- 📦 **[PEDIDOS]**: Correção de bug que impedia a visualização de pedidos que foram feitos no força de vendas e no easydata.
+- 📦 **[PEDIDOS]**: Ao enviar pedidos, bloquear demais botões para evitar conflitos e cliques acidentais.
+- 📦 **[PEDIDOS]**: Ao editar os totais de um produto, aparecia um placeholder de 1% no campo de desconto/acréscimo.
+- 📦 **[PEDIDOS]**: Filtro de vendedores, é possível filtrar por mais de um vendedor, na tela de pedidos e na tela de clientes.
+- 👤 **[CLIENTES]**: Filtro de cidades, agora é possível filtrar clientes de cidades específicas.
+
+
+---
 ## **🚀 1.2.133** (BETA INTERNO) – *25/09/2026*  
 **Novidades & Melhorias** 
 
