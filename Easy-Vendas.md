@@ -4,7 +4,7 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 
 
 ---
-## **🚀 1.2.133** (BETA INTERNO) – *01/10/2026*  
+## **🚀 1.2.134** (BETA INTERNO) – *01/10/2026*  
 **Novidades & Melhorias** 
 
 - 💵 **[IMPOSTOS]**: Correção nos valores do cálculo de ICMS-ST.
