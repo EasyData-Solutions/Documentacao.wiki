@@ -4,6 +4,15 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 
 
 ---
+## **🚀 1.2.135** (BETA INTERNO) – *02/10/2026*  
+**Novidades & Melhorias** 
+
+- 📱 **[DESIGN]**: Corrige textos com mais de 1 linha, trazendo quebra de linha e ajuste refinado. (Razão social na tela de detalhes de clientes e campo de observações do detalhes do pedido)
+- 📱 **[SYNC]**: Limite de 5 dias sem sincronização, ao abrir o app offline e for detectado mais de 5 dias de atraso na sincronização, o login vai ser bloqueado e vai ser avisado da necessidade de atualização dos registros.
+- 📦 **[PEDIDOS]**: Correção do cálculo de imposto ICMS-ST em pedidos do mesmo estado.
+
+
+---
 ## **🚀 1.2.134** (BETA INTERNO) – *01/10/2026*  
 **Novidades & Melhorias** 
 
