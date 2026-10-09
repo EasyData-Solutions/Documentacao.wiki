@@ -4,6 +4,28 @@ Fique por dentro e aproveite ao máximo os recursos! 🚀
 
 
 ---
+## **🚀 1.2.137** (BETA INTERNO) – *09/10/2026*  
+**Novidades & Melhorias** 
+
+- 📱 **[DESIGN]**: Corrige textos com mais de 1 linha, trazendo quebra de linha e ajuste refinado. (Razão social na tela de detalhes de clientes e campo de observações do detalhes do pedido)
+
+- 👤 **[USUÁRIO]**: Corrige configuração de usuário que libera a criação de novos clientes.
+- 💵 **[IMPOSTOS]**: Correção de cálculo de impostos em clientes com diferentes operações registradas.
+- 📱 **[DESIGN]**: Correções de cores e fontes no modo escuro, para facilitar a visão e padronizar o aplicativo.
+
+
+---
+## **🚀 1.2.136** (BETA INTERNO) – *09/10/2026*  
+**Novidades & Melhorias** 
+
+- 📦 **[PRODUTOS]**: Adiciona preço unitário promocional da tela de personalização de produtos, no pedido novo.
+- 📱 **[DESIGN]**: Corrige a margem e espaços do card de saldo flex.
+- 📱 **[DESIGN]**: Adiciona carrossel e compartilhamento de produtos, dentro da personalização do produto, em pedido novo.
+- 📱 **[DESIGN]**: Corrige alguns espaços em branco na homepage do app. 
+- 📦 **[EMPRESA]**: Corrige criação de tabelas ao limpar dados do aplicativo, depois da limpeza um erro de tabela não criada aparecia.
+
+
+---
 ## **🚀 1.2.135** (BETA INTERNO) – *02/10/2026*  
 **Novidades & Melhorias** 
 
