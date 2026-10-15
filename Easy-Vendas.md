@@ -2,13 +2,28 @@
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyVendas**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
+---
+## **🚀 1.2.139** (BETA INTERNO) – *14/10/2026*  
+**Novidades & Melhorias** 
+
+- 👤 **[CLIENTES]**: Melhora filtragem e listagem de clientes, ajustando a performance em todas as telas.
+- 📦 **[PEDIDOS]**: Corrige cálculo de desconto ao editar o produto.
+- 📦 **[PEDIDOS]**: Corrige filtro de produtos na tela de pedidos, filtragem pelo nome fica disponível enquanto não avançar de tela.
+- 📱 **[DESIGN]**: Corrige cores de textos no modo escuro, facilitando a leitura.
+
+
+---
+## **🚀 1.2.138** (BETA INTERNO) – *13/10/2026*  
+**Novidades & Melhorias**  
+- 📦 **[EMPRESA]**: Corrige configuração de ST Embutido, que desconsidera cálculo de ST quando ativado.
+- 📦 **[EMPRESA]**: Correção de configuração de prazo inadimplência, ajustando a sincronização do valor e corrigindo lógica de dias.
+- 📦 **[PEDIDOS]**: Corrige comportamento de desfoque no input de totais de um produto.
+
 
 ---
 ## **🚀 1.2.137** (BETA INTERNO) – *09/10/2026*  
 **Novidades & Melhorias** 
-
 - 📱 **[DESIGN]**: Corrige textos com mais de 1 linha, trazendo quebra de linha e ajuste refinado. (Razão social na tela de detalhes de clientes e campo de observações do detalhes do pedido)
-
 - 👤 **[USUÁRIO]**: Corrige configuração de usuário que libera a criação de novos clientes.
 - 💵 **[IMPOSTOS]**: Correção de cálculo de impostos em clientes com diferentes operações registradas.
 - 📱 **[DESIGN]**: Correções de cores e fontes no modo escuro, para facilitar a visão e padronizar o aplicativo.
