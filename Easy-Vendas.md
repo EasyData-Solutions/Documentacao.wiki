@@ -2,10 +2,29 @@
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyVendas**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
+
+## **🚀 1.2.142** (BETA INTERNO) – *19/10/2026*  
+**Novidades & Melhorias** 
+- 💵 **[FLEX]**: Supervisores agora conseguem ver o extrato flex dos vendedores supervisionados.
+- 📦 **[PEDIDOS]**: Corrige bloqueio de pedidos quando o valor total excede o limite de credito disponivel. 
+
+
+---
+## **🚀 1.2.141** (BETA INTERNO) – *16/10/2026*  
+**Novidades & Melhorias** 
+- 📦 **[PEDIDOS]**: Corrige preço do cabeçalho do pedido enviado, mostrando valor correto considerando tributos
+
+
+---
+## **🚀 1.2.140** (BETA INTERNO) – *14/10/2026*  
+**Novidades & Melhorias** 
+- 📦 **[PEDIDOS]**: Corrige pedidos bloqueados que apareciam na aba de enviados como cancelados.
+- 📦 **[PEDIDOS]**: Corrige carregamento dos detalhes financeiros do cliente, na tela de novo pedido.
+
+
 ---
 ## **🚀 1.2.139** (BETA INTERNO) – *14/10/2026*  
 **Novidades & Melhorias** 
-
 - 👤 **[CLIENTES]**: Melhora filtragem e listagem de clientes, ajustando a performance em todas as telas.
 - 📦 **[PEDIDOS]**: Corrige cálculo de desconto ao editar o produto.
 - 📦 **[PEDIDOS]**: Corrige filtro de produtos na tela de pedidos, filtragem pelo nome fica disponível enquanto não avançar de tela.
