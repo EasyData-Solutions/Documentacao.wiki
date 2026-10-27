@@ -3,6 +3,11 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 
+## **🚀 1.2.147** – *27/10/2026*  
+**Novidades & Melhorias** 
+- 📱 **[DESIGN]**: Ajuste na bottom bar do aplicativo, corrige espaços e botões escondidos.
+
+
 ## **🚀 1.2.146** – *26/10/2026*  
 **Novidades & Melhorias** 
 - 📱 **[SYNC]**: Corrige chamadas na api e no banco de algumas etapas da sincronização, para melhorar o desempenho.
