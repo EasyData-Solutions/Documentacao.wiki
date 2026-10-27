@@ -3,6 +3,7 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 
+
 ## **🚀 1.2.142** (BETA INTERNO) – *19/10/2026*  
 **Novidades & Melhorias** 
 - 💵 **[FLEX]**: Supervisores agora conseguem ver o extrato flex dos vendedores supervisionados.
