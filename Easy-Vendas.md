@@ -3,6 +3,31 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 
+## **🚀 1.2.146** – *26/10/2026*  
+**Novidades & Melhorias** 
+- 📱 **[SYNC]**: Corrige chamadas na api e no banco de algumas etapas da sincronização, para melhorar o desempenho.
+- 📦 **[PEDIDOS]**: Corrige logout do aplicativo.
+
+
+## **🚀 1.2.145** – *23/10/2026*  
+**Novidades & Melhorias** 
+- 📱 **[HOME]**: Ajuste na bottom bar, remove espaço cinza e ajusta a barra de menu para harmonizar com o resto do aplicativo.
+- 📦 **[PEDIDOS]**: Corrige totais e número de pedidos, na listagem de pedidos.
+- 📦 **[EMPRESA]**: Ajustes na seleção de empresas, ao abrir a seleção a listagem é rolada até a empresa selecionada.
+
+
+## **🚀 1.2.144** – *22/10/2026*  
+**Novidades & Melhorias** 
+- 📱 **[HOME]**: Corrige conflito de chamadas que causava erro ao buscar dados da empresa.
+- 📦 **[PEDIDOS]**: Nova configuração de pedidos sincronizados, corte de pedidos sincronizados a partir de um limite de tempo.
+
+
+## **🚀 1.2.143** – *20/10/2026*  
+**Novidades & Melhorias** 
+- 💵 **[FLEX]**: Mudanças nas informações mostradas na tela, remoção de sugestão de limite diário.
+- 💵 **[LIMITES]**: Correção na barra de progresso dos limites de crédito do cliente, mostrando corretamente os valores e a progressão do uso desses créditos.
+- 📦 **[PEDIDOS]**: Corrige comportamento ao trocar o cliente de um pedido em um orçamento já criado, se o cliente for inadimplente, o pedido passa a ficar bloqueado.
+
 
 ## **🚀 1.2.142** (BETA INTERNO) – *19/10/2026*  
 **Novidades & Melhorias** 
