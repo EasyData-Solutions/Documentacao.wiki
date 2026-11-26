@@ -3,6 +3,37 @@ Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas 
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
 
+## **🚀 1.2.153** – *26/10/2026*  
+**Novidades & Melhorias** 
+- 📦 **[PEDIDOS]**: Adicionado o campo de prazo de cancelamento, que controla o prazo limite de pedidos pendentes, ao passar desse prazo esses pedidos são excluídos.
+- 📱 **[LOGIN]**: Funcionalidade de demonstração, ao clicar é digitado uma conta de teste ligada ao banco de teste. 
+
+## **🚀 1.2.152** – *25/11/2026*  
+**Novidades & Melhorias** 
+- 📱 **[SYNC]**: Melhorias na sincronização, melhor organização de chamadas e consequentemente menor tempo para baixar as novas informações.
+- 📱 **[SYNC]**: Mudanças na sincronização, valores, produtos e outros dados do histórico de pedidos são baixados em segundo plano, depois da sincronização, para evitar demora.
+
+## **🚀 1.2.151** – *23/11/2026*  
+**Novidades & Melhorias** 
+- 📦 **[PEDIDOS]**: Corrige valores da validação do desconto total do pedido, a partir do flex.
+- 📱 **[SYNC]**: Ajusta sincronização forçada, trazendo sempre os dados atualizados de usuário/vendedor.  
+
+## **🚀 1.2.150** – *18/11/2026*  
+**Novidades & Melhorias** 
+- 📱 **[LOGIN]**:  Corrige problemas de login ao tentar entrar sem internet/offline.
+- 📦 **[PEDIDOS]**: Corrige cálculo de desconto ncm em produtos com algum desconto.
+- 📦 **[PEDIDOS]**: Corrige comportamento de duplicação de pedido ao enviar.
+
+## **🚀 1.2.149** – *11/11/2026*  
+**Novidades & Melhorias** 
+- 📦 **[PEDIDOS]**: Corrige envio de campos incorretos no pedido.
+- 📦 **[PEDIDOS]**: Corrige valor total do pedido, considerando acréscimos/descontos e o valor dos impostos, no canto inferior do novo pedido.
+
+## **🚀 1.2.148** – *28/10/2026*  
+**Novidades & Melhorias** 
+- 📦 **[EMPRESA]**: Corrige login em determinada empresa, quando acontece algum problema na busca dos dados, seja por api ou internet, e loga com os dados salvos localmente.
+
+
 ## **🚀 1.2.147** – *27/10/2026*  
 **Novidades & Melhorias** 
 - 📱 **[DESIGN]**: Ajuste na bottom bar do aplicativo, corrige espaços e botões escondidos.
