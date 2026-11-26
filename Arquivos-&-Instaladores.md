@@ -39,7 +39,7 @@
 | Arquivo                | Descrição                                              | Download |
 |--------------------------|--------------------------------------------------------|----------|
 | 🗄️ **SQL Server 2016**    | Ferramenta que instalador do SQL Server 2016 Enterprise/Express                    | [⬇️ Baixar](https://download.microsoft.com/download/A/C/6/AC6F2802-4CC4-40B2-B333-395A4291EF29/SQLServer2016-SSEI-Eval.exe?culture=en-in&country=in) |
-| 🗄️ **SQL Server 2019**    | Ferramenta que instalador do SQL Server 2019 Enterprise/Express                   | [⬇️ Baixar](https://download.microsoft.com/download/4/8/6/486005eb-7aa8-4128-aac0-6569782b37b0/SQL2019-SSEI-Eval.exe) |
+| 🗄️ **SQL Server 2019**    | Ferramenta que instalador do SQL Server 2019 Enterprise/Express                   | [⬇️ Baixar](https://api.files.easydata.info/file/instaladores/SQL2019-SSEI-Eval.exe) |
 | 🗄️ **Management Studio 20**    | Instalador SQL Server Management Studio 20                   | [⬇️ Baixar](https://download.microsoft.com/download/7519f0ff-997c-4f36-b5aa-9a51d47dd34c/SSMS-Setup-PTB.exe) |
 | 🗄️ **Management Studio 19**    | Instalador SQL Server Management Studio 19, Mais estável      | [⬇️ Baixar](https://download.microsoft.com/download/7/7/3/7738e337-ed99-40ea-b8ae-f639162c83c3/SSMS-Setup-PTB.exe) |
 
