@@ -2,8 +2,24 @@
 Acompanhe aqui tudo que chegou de novo, foi melhorado ou corrigido nas últimas atualizações do **EasyVendas**.  
 Fique por dentro e aproveite ao máximo os recursos! 🚀  
 
+## **🚀 1.2.156** – *18/12/2026*  
+**Novidades & Melhorias** 
+- 🎁 **[BONIFICAÇÃO]**: Implementação de nova funcionalidade de bonificação, rotina alternativa da criação de pedidos, com tipo de operação marcado como bonificação.
+- 📱 **[LOGIN]**: Ajustes no login offline, trazendo fallback de problemas externos (falha na api) e ajuste de falha ao encontrar dados salvos de empresas.
+- 👤 **[CLIENTES]**: Valida campo de razão social no cadastro de clientes, para impedir cadastros duplicados.
 
-## **🚀 1.2.153** – *26/10/2026*  
+## **🚀 1.2.155** – *02/12/2026*  
+**Novidades & Melhorias** 
+- 📦 **[PEDIDOS]**: Corrige problema de pedidos bloqueados no app, além de unificar validação de inconsistências no pedido, trazendo mais informações ao usuário.
+
+
+## **🚀 1.2.154** – *27/11/2026*  
+**Novidades & Melhorias** 
+- 📱 **[LOGIN]**: Ao escolher a demonstração, o usuário deve confirmar se quer alterar os dados de acesso pelos dados de teste.
+- 📱 **[SYNC]**: Corrige gatilhos que chamavam a sincronização em momentos errados. 
+
+
+## **🚀 1.2.153** – *26/11/2026*  
 **Novidades & Melhorias** 
 - 📦 **[PEDIDOS]**: Adicionado o campo de prazo de cancelamento, que controla o prazo limite de pedidos pendentes, ao passar desse prazo esses pedidos são excluídos.
 - 📱 **[LOGIN]**: Funcionalidade de demonstração, ao clicar é digitado uma conta de teste ligada ao banco de teste. 
